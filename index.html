@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edizzo: edit video by editing the words</title>
+<meta name="description" content="A video editor for Windows and Mac that writes down what was said, suggests the cuts, and leaves every decision to you. Your videos stay on your computer.">
+<meta property="og:title" content="Edizzo: cut the words, cut the video">
+<meta property="og:description" content="A video editor for Windows and Mac that suggests the cuts and leaves every decision to you.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ehoneahobed.github.io/edizzo-downloads/">
+<meta property="og:image" content="https://ehoneahobed.github.io/edizzo-downloads/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffc72e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{--yellow:#ffc72e;--ink:#211a02;--blue:#9ad7ea;--paper:#f4f2ec;--bench:#222220;--well:#1a1a19;--line:#4d4d47;--red:#ff5a4f;--slant:15deg}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 18px/1.55 "Avenir Next","Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--yellow)}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
+.dark :focus-visible{outline-color:var(--yellow)}
+h1,h2{font-weight:800;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
+h1{font-size:clamp(46px,8.4vw,108px)}
+h2{font-size:clamp(34px,5vw,60px)}
+h3{font-size:21px;letter-spacing:-.01em;line-height:1.25}
+.top{display:flex;align-items:center;justify-content:space-between;padding:26px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:25px;letter-spacing:-.03em;text-decoration:none}
+.brand svg{width:46px;height:46px;display:block}.brand .word{width:auto;height:34px}
+.top nav{display:flex;gap:26px;font-weight:600;font-size:16px}
+.hero{padding-bottom:64px}
+.hero h1{margin:44px 0 26px;max-width:none}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 56px;align-items:end;margin-bottom:52px}
+.lead p{font-size:21px;line-height:1.45;max-width:34em}
+.get{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.btn{display:inline-block;background:var(--ink);color:var(--yellow);font-weight:700;font-size:19px;text-decoration:none;padding:17px 46px 17px 28px;border-radius:8px;clip-path:polygon(0 0,100% 0,calc(100% - 17px) 100%,0 100%)}
+.btn:hover{background:#3a2f08}
+.small{font-size:15px}
+/* the bench: a working piece of transcript */
+.bench{background:var(--bench);color:var(--paper);border-radius:14px;padding:30px 34px 28px}
+.benchhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center;margin-bottom:20px}
+.benchhead p{color:#b5b2a8;font-size:16px}
+.apply{font:inherit;font-size:16px;font-weight:700;color:var(--ink);background:var(--yellow);border:0;border-radius:6px;padding:10px 18px;cursor:pointer}
+.apply:hover{background:#ffd55f}
+.words{font-size:clamp(22px,2.9vw,34px);line-height:1.62;letter-spacing:-.01em}
+.w{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:0 .1em;border-radius:4px;cursor:pointer}
+.w:hover{background:#383834}
+.w.sug{box-shadow:inset 0 -.12em var(--blue)}
+.w[aria-pressed=true]{color:#8b8980;text-decoration:line-through;text-decoration-color:var(--yellow);text-decoration-thickness:.13em;box-shadow:none}
+.strip{display:flex;height:64px;margin-top:26px;background:var(--well);border-radius:6px;overflow:hidden}
+.clip{background:#7fa8c9;border-right:2px solid var(--bench);min-width:0;transition:flex-grow .28s ease,border-width .28s ease}
+.clip.sug{background:var(--blue)}
+.clip.out{flex-grow:0!important;border-right-width:0}
+.rest{background:none}
+.time{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:16px;color:#b5b2a8;font-variant-numeric:tabular-nums}
+.time strong{color:var(--paper)}
+/* steps */
+.steps{background:var(--paper);padding:104px 0}
+.steps ol{list-style:none;padding:0;margin-top:52px}
+.steps li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:12px 48px;padding:26px 0 26px 78px;position:relative}
+.steps li::before{content:"";position:absolute;left:6px;top:34px;width:46px;height:16px;background:var(--ink);transform:skewX(calc(var(--slant)*-1))}
+.steps li:nth-child(2)::before{background:#5fb5cf;width:32px}
+.steps li h3{font-size:27px}
+/* goals */
+.goals{background:var(--bench);color:var(--paper);padding:104px 0}
+.goals .cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px}
+.goals dl{display:grid;gap:30px}
+.goals dt{font-weight:700;font-size:25px;letter-spacing:-.02em;color:var(--yellow)}
+.goals dd{margin:4px 0 0;color:#d8d5cb;max-width:36em}
+.goals .aside{margin-top:22px;color:#b5b2a8;max-width:26em}
+/* privacy */
+.home{background:var(--blue);padding:104px 0}
+.home p{font-size:21px;max-width:33em;margin-top:26px}
+.home p+p{margin-top:16px}
+/* get */
+.last{background:var(--yellow);padding:104px 0 72px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 64px;margin:44px 0 60px}
+.pair p,.pair ul{margin-top:12px;max-width:31em}
+.pair ul{padding-left:1.1em}
+.pair .btn{margin-top:20px}
+footer{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:16px;font-weight:600}
+@media(max-width:800px){.lead,.goals .cols,.pair,.steps li{grid-template-columns:minmax(0,1fr)}.steps,.goals,.home,.last{padding-block:72px}.bench{padding:22px 20px}.top nav{gap:18px}.steps li{padding-left:66px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top" id="top"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824"><rect x="100" y="100" width="824" height="824" rx="185" fill="#222220"/><g transform="translate(260 228)"><path fill="#ff5a4f" d="M0 22Q0 0 22 0H122Q144 0 144 22V60Q144 72 135 80L94 116V546Q94 568 72 568T50 546V116L9 80Q0 72 0 60Z"/>
+<rect fill="#ffc72e" x="136" y="96" width="368" height="124" rx="22"/>
+<rect fill="#9ad7ea" x="136" y="250" width="230" height="124" rx="22"/>
+<rect fill="#f4f2ec" x="136" y="404" width="368" height="124" rx="22"/></g></svg><svg class="word" viewBox="230 0 606 175" role="img" aria-label="edizzo"><g transform="translate(242 57.5)" stroke="#211A02" fill="#211A02">
+<g fill="none" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 50H88A38 38 0 1 0 76.9 76.9"/>
+<circle cx="168" cy="50" r="38"/><path d="M206-35V88"/>
+<path d="M248 12V88"/>
+<path d="M290 12H356L290 88H356"/>
+<path d="M398 12H464L398 88H464"/>
+<circle cx="544" cy="50" r="38"/>
+</g>
+<circle cx="248" cy="-22" r="15"/>
+</g>
+</svg></a>
+    <nav aria-label="Page"><a href="GUIDE.html">Guide</a><a href="#download">Download</a></nav>
+  </header>
+  <main>
+  <h1>Cut the words,<br>cut the video.</h1>
+  <div class="lead">
+    <p>Edizzo writes down what was said, marks the parts worth cutting, and waits for you to decide. It runs on your own computer.</p>
+    <div class="get"><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.1.0/Edizzo-0.1.0-Setup.exe">Download for Windows</a><span class="small">Free early test version, 267 MB. Mac version coming soon.</span></div>
+  </div>
+  <section class="bench dark" aria-label="Try it">
+    <div class="benchhead"><p>Try it: click any word to cut it. The blue lines are Edizzo's suggestions.</p><button class="apply" type="button">Apply all suggestions</button></div>
+    <div class="words" id="words"></div>
+    <div class="strip" id="strip" aria-hidden="true"></div>
+    <div class="time"><span aria-live="polite" id="len"></span><span>A sample to play with, not the app itself.</span></div>
+  </section>
+</div></div>
+
+<section class="steps"><div class="wrap">
+  <h2>From raw clips to a finished video</h2>
+  <ol>
+    <li><h3>Drop in your videos</h3><p>Say what you want to make and pick a size: YouTube, Shorts and TikTok, square, Instagram, or your own. Edizzo only reads your files. It never changes or moves them.</p></li>
+    <li><h3>Look through the suggestions</h3><p>Edizzo proposes cuts, captions, zooms and music, each with a preview. Apply one, skip it, or ask in your own words, such as "cut the ums". You can undo everything.</p></li>
+    <li><h3>Finish by hand and export</h3><p>There's a full timeline underneath: trim, split, add titles, photos, sound and transitions. Your own edits always win over Edizzo's.</p></li>
+  </ol>
+</div></section>
+
+<section class="goals dark"><div class="wrap cols">
+  <div><h2>What do you want to make?</h2><p class="aside">Edizzo asks this when you start a project, then prepares the edit to suit.</p></div>
+  <dl>
+    <div><dt>Clean up my talking video</dt><dd>Cut the pauses and the ums, clean the voice, add captions.</dd></div>
+    <div><dt>Make short clips from a long video</dt><dd>The best moments, reframed upright, with captions.</dd></div>
+    <div><dt>Edit a vlog or b-roll montage</dt><dd>Your best shots, cut to the beat of the music.</dd></div>
+    <div><dt>Just let me edit</dt><dd>Your clips in order on a timeline, and nothing done for you.</dd></div>
+  </dl>
+</div></section>
+
+<section class="home"><div class="wrap">
+  <h2>Your videos stay on your computer</h2>
+  <p>Edizzo prepares, edits and exports on your own machine. After it downloads its speech model once, it works without the internet.</p>
+  <p>You can choose to use Claude for bigger requests. Then the words that were said and small still pictures are sent to answer them. Nothing is sent unless you choose that.</p>
+</div></section>
+
+<section class="last" id="download"><div class="wrap">
+  <h2>Try the early version</h2>
+  <div class="pair">
+    <div><h3>Windows 10 or 11, 64-bit</h3><p>If Windows says "Windows protected your PC", click <strong>More info</strong>, then <strong>Run anyway</strong>. It says this because this early version isn't signed yet.</p><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.1.0/Edizzo-0.1.0-Setup.exe">Download for Windows</a></div>
+    <div><h3>Mac with Apple silicon</h3><p>Coming soon, for M1 and newer on macOS 13 or later.</p></div>
+    <div><h3>What you need</h3><p>About 4 GB of free space, and the internet for your first project, to download the 1.6 GB speech model once.</p></div>
+    <div><h3>Good to know</h3><p>Transcripts and captions work in English only for now. Things will break: use <strong>Feedback</strong> inside the app to say what happened.</p></div>
+  </div>
+  <footer><a href="GUIDE.html">Guide to your first edit</a><a href="https://github.com/ehoneahobed/edizzo-downloads/releases">All versions</a></footer>
+</div></section>
+</main>
+<script>
+// [word, seconds, suggested]
+const W=[["So,",.4,1],["um,",.5,1],["the",.2],["first",.4],["thing",.3],["I",.1],["learned",.4],["is",.2],["is",.3,1],["that",.2],["you",.2],["don't,",.3],["you",.2,1],["know,",.4,1],["need",.3],["a",.1],["big",.3],["camera",.5],["to",.1],["uh",.6,1],["tell",.3],["a",.1],["good",.3],["story.",.6]];
+const words=document.getElementById("words"),strip=document.getElementById("strip"),len=document.getElementById("len"),apply=document.querySelector(".apply");
+const all=W.reduce((s,w)=>s+w[1],0),btns=[],clips=[];
+const rest=Object.assign(document.createElement("div"),{className:"rest"});
+W.forEach(([t,s,sug],i)=>{const b=document.createElement("button");b.type="button";b.className="w"+(sug?" sug":"");b.textContent=t;b.setAttribute("aria-pressed","false");b.onclick=()=>{cut(i,b.getAttribute("aria-pressed")!=="true");show()};words.append(b," ");btns.push(b);
+const c=document.createElement("div");c.className="clip"+(sug?" sug":"");c.style.flex=s+" 1 0";strip.append(c);clips.push(c)});
+strip.append(rest);
+function cut(i,on){btns[i].setAttribute("aria-pressed",on);clips[i].classList.toggle("out",on)}
+function show(){const gone=W.reduce((s,w,i)=>s+(btns[i].getAttribute("aria-pressed")==="true"?w[1]:0),0);rest.style.flex=gone+" 1 0";len.innerHTML="<strong>"+(all-gone).toFixed(1)+" seconds</strong>"+(gone?", "+gone.toFixed(1)+" cut":"");
+apply.textContent=W.every((w,i)=>(btns[i].getAttribute("aria-pressed")==="true")===!!w[2])?"Undo":"Apply all suggestions"}
+apply.onclick=()=>{const undo=apply.textContent==="Undo";W.forEach((w,i)=>cut(i,!undo&&!!w[2]));show()};show();
+</script>
+</body></html>
