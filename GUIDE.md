@@ -105,7 +105,7 @@ If Edizzo misbehaves, **Help > Show logs** opens the log folder.
 
 ## New versions
 
-New versions are put on the [downloads page](README.md). Install one over the old one: your
+New versions are put on the [downloads page](https://ehoneahobed.github.io/edizzo-downloads/#download). Install one over the old one: your
 projects stay as they are.
 
 ## Privacy
