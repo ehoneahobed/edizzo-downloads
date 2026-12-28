@@ -100,7 +100,7 @@ the intro punchier") and for the **Assistant**, press **Settings** (top right, o
 choose one under **AI and Claude**:
 
 On a Mac with version 0.1.0, open **Edizzo > AI settings…** instead. It has the key and **On this
-Mac**; your Claude plan comes with the next Mac version.
+Mac**; your Claude plan and the new Assistant come with the next Mac version.
 
 - **Your Claude plan, no key:** install [Claude Code](https://code.claude.com/docs) on this
   computer and sign in to it, then tick **Use my Claude Code**. Edizzo starts that program for
@@ -108,6 +108,12 @@ Mac**; your Claude plan comes with the next Mac version.
 - **A Claude API key:** paste your own. It's kept in your Mac's Keychain.
 - **On this Mac:** click **Get it** (about 2.3 GB, once). It's private and works offline,
   but it's less capable.
+
+The **Assistant** (on the left) can do nearly everything you can. Try "put the Match day set on
+my video", "add calm music", "the captions say Edizo, it should be Edizzo", "make three Shorts" or
+"export it". It shows each step, and all the edits from one request are one Undo. Exports, Shorts
+and transcripts it starts show their progress in the chat. When only you can do something, like
+choosing a file on your computer or recording your voice, it gives you a button to the right place.
 
 ## Sending feedback
 

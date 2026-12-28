@@ -8,7 +8,7 @@ and your notes are what make it better.
 
 | Your computer | File |
 |---|---|
-| Windows 10 or 11, 64-bit | [Edizzo-0.2.0-Setup.exe](https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.2.0/Edizzo-0.2.0-Setup.exe) (271 MB) |
+| Windows 10 or 11, 64-bit | [Edizzo-0.3.0-Setup.exe](https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.3.0/Edizzo-0.3.0-Setup.exe) (271 MB) |
 | Mac with Apple silicon (M1 or newer), macOS 13 or later | [Edizzo-0.1.0-arm64.dmg](https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.1.0/Edizzo-0.1.0-arm64.dmg) (449 MB) |
 
 You need about 4 GB of free space. The first project downloads a speech-to-text model
@@ -32,8 +32,8 @@ This early version isn't signed with an Apple Developer ID or checked by Apple, 
 block it or warn you, and may say Edizzo "is damaged". The
 [guide](https://ehoneahobed.github.io/edizzo-downloads/GUIDE.html#install) shows how to open it.
 
-The Mac file is version 0.1.0 for now: Settings, updates from inside the app and using your
-Claude plan come with its next version.
+The Mac file is version 0.1.0 for now: Settings, updates from inside the app, using your
+Claude plan and the new Assistant come with its next version.
 
 ## New versions
 
