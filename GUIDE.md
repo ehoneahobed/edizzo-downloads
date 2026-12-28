@@ -1,14 +1,16 @@
 # Trying Edizzo: a guide for pilot testers
 
-Thank you for trying Edizzo. It turns your videos into a finished edit and short clips,
-and lets you change anything by hand or by asking. This is an early version: things will
-break, and your notes are what make it better.
+Thank you for trying Edizzo. It does the slow part of editing for you (finding the ums, the
+pauses and the best moments), and leaves every decision to you. You can change anything by hand
+or by asking. This is an early version: things will break, and your notes are what make it better.
+
+This guide is for version 0.3.0, on Windows and the Mac.
 
 ## What you need
 
 - A Mac with Apple silicon (M1 or newer), or a 64-bit Windows 10 or 11 PC (see
   [Install on Windows](#install-on-windows)). Intel Macs aren't supported.
-- macOS 13 Ventura or newer.
+- On a Mac, macOS 13 Ventura or newer.
 - About 4 GB of free space: about 1 GB for the app, plus 1.6 GB for the speech-to-text
   model it downloads the first time.
 - An internet connection for your first project, to download that model once. After that,
@@ -54,7 +56,7 @@ What's different on Windows:
   without an NVIDIA graphics card. Try a short video first.
 - Exports use your graphics card's encoder (NVIDIA, Intel or AMD), or Windows' own.
 - The free AI that runs on the computer isn't on Windows yet. Claude works, with your own
-  Claude plan or a key; a key is kept in Windows Credential Manager.
+  Claude plan or a key.
 - Logs are in `%APPDATA%\Edizzo\logs` (**Help > Show logs** opens them).
 
 ## Your first edit (about 5 minutes)
@@ -71,12 +73,19 @@ What's different on Windows:
 5. Edit by hand on the timeline: drag the clip edges, **S** splits at the playhead,
    **Delete** removes. Add text, photos, sounds and music from the tool rail on the left.
 6. Press **⌘K** and ask in your own words, for example "cut the ums", "zoom in 2x" or
-   "add a title: Welcome".
-7. Click **Export**. The finished video goes to **Movies > Edizzo Exports**, or
-   to **Edizzo Exports** in your home folder if your own videos lie straight in **Movies**.
+   "add a title: Welcome". These work without Claude.
+7. Click **Export**. The finished video goes to **Movies > Edizzo Exports** (**Videos > Edizzo
+   Exports** on Windows), or to **Edizzo Exports** in your home folder if your own videos lie
+   straight in that Movies or Videos folder.
 
 **Help > Getting started tips** shows the tour again, and **Help > Keyboard shortcuts**
 lists every key.
+
+## Short clips from a long video
+
+Open **Shorts** on the tool rail and let Edizzo look for the strongest moments. It turns them
+upright and adds captions. Watch each one, make it longer or shorter, remove the ones you don't
+want, then export them together.
 
 ## Templates, captions and your own look
 
@@ -91,20 +100,23 @@ lists every key.
 - **Sets:** captions, titles, icons, transitions and sounds that go together, put on the whole
   video in one click.
 - **Your brand:** save your logo, colours and fonts once, then use them on any video.
+- **Sound:** 22 songs and 84 sound effects, made for Edizzo, are under **Audio**. You can also
+  record your voice there, or bring in your own music.
 - **Split screen:** add a photo or video, then choose which side of the picture it fills.
 
 ## Using Claude (optional)
 
 Edizzo suggests edits without any AI service. For bigger requests in your own words ("make
-the intro punchier") and for the **Assistant**, press **Settings** (top right, or ⌘,) and
-choose one under **AI and Claude**:
+the intro punchier"), press **Settings** (top right, or ⌘,) and choose one under **AI and
+Claude**. The **Assistant** needs one of the first two:
 
 - **Your Claude plan, no key:** install [Claude Code](https://code.claude.com/docs) on this
   computer and sign in to it, then tick **Use my Claude Code**. Edizzo starts that program for
   you and never sees your sign-in. What you ask counts towards your plan's usage.
-- **A Claude API key:** paste your own. It's kept in your Mac's Keychain.
-- **On this Mac:** click **Get it** (about 2.3 GB, once). It's private and works offline,
-  but it's less capable.
+- **A Claude API key:** paste your own. It's kept in your Mac's Keychain, or in Windows
+  Credential Manager.
+- **On this Mac** (not on Windows yet): click **Get it** (about 2.3 GB, once). It's private and
+  works offline, but it's less capable, and it can't run the Assistant.
 
 The **Assistant** (on the left) can do nearly everything you can. Try "put the Match day set on
 my video", "add calm music", "the captions say Edizo, it should be Edizzo", "make three Shorts" or
@@ -123,7 +135,7 @@ This is the most useful thing you can do.
    to the person who gave you Edizzo.
 
 The zip holds your notes, screenshots, the list of edits in the project, the app's logs,
-and your Edizzo and macOS versions. It never holds your video, photos or sound, and your
+and the versions of Edizzo and your computer's system. It never holds your video, photos or sound, and your
 user name is replaced by `~` in file paths.
 
 If Edizzo misbehaves, **Help > Show logs** opens the log folder.
@@ -141,12 +153,12 @@ the old one.
 
 ## Privacy
 
-- Your videos, photos, sounds, transcripts and projects stay on your Mac.
+- Your videos, photos, sounds, transcripts and projects stay on your computer.
 - If you turn on Claude, the words that were said and small still frames are sent to
   Anthropic to answer your requests. File paths and people's names are not sent.
 - Once a day Edizzo checks whether a new version is out. That only reads a small
   list; nothing about you is sent, and you can turn it off in Settings.
-- Feedback leaves your Mac only when you send it yourself.
+- Feedback leaves your computer only when you send it yourself.
 
 **Help > Privacy** says the same in the app.
 
@@ -154,7 +166,8 @@ the old one.
 
 - Transcripts, captions and editing by what was said work in English only. Other
   languages can still be edited by hand.
-- On a Mac, Apple silicon only. Windows is newer and less tested than the Mac.
+- On a Mac, Apple silicon only.
+- The app isn't signed by Apple or Microsoft yet, so your computer warns you the first time.
 - There is no sample project yet: bring a few of your own videos (a talk, an interview, a
   vlog or an event works best).
 - Updates don't install themselves: you press Download, then follow the setup.

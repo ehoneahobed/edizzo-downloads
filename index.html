@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Edizzo: edit video by editing the words</title>
-<meta name="description" content="A video editor for Windows and Mac that writes down what was said, suggests the cuts, and leaves every decision to you. Your videos stay on your computer.">
-<meta property="og:title" content="Edizzo: cut the words, cut the video">
-<meta property="og:description" content="A video editor for Windows and Mac that suggests the cuts and leaves every decision to you.">
+<title>Edizzo: finish the video you keep putting off</title>
+<meta name="description" content="Edizzo finds the ums, pauses and restarts for you, and cutting one is as easy as deleting a word. A video editor for Windows and Mac. Your videos stay on your computer.">
+<meta property="og:title" content="Edizzo: finish the video you keep putting off">
+<meta property="og:description" content="The slow part of editing is done when you sit down, and every decision stays yours. For Windows and Mac.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ehoneahobed.github.io/edizzo-downloads/">
-<meta property="og:image" content="https://ehoneahobed.github.io/edizzo-downloads/share.png">
+<meta property="og:image" content="https://ehoneahobed.github.io/edizzo-downloads/share-2.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffc72e">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -31,10 +31,10 @@ h3{font-size:21px;letter-spacing:-.01em;line-height:1.25}
 .brand svg{width:46px;height:46px;display:block}.brand .word{width:auto;height:34px}
 .top nav{display:flex;gap:26px;font-weight:600;font-size:16px}
 .hero{padding-bottom:64px}
-.hero h1{margin:44px 0 26px;max-width:none}
-.lead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 56px;align-items:end;margin-bottom:52px}
+.hero h1{margin:44px 0 38px;max-width:none}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 56px;align-items:start;margin-bottom:52px}
 .lead p{font-size:21px;line-height:1.45;max-width:34em}
-.get{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.get{max-width:570px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
 .btn{display:inline-block;background:var(--ink);color:var(--yellow);font-weight:700;font-size:19px;text-decoration:none;padding:17px 46px 17px 28px;border-radius:8px;clip-path:polygon(0 0,100% 0,calc(100% - 17px) 100%,0 100%)}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn:hover{background:#3a2f08}
@@ -71,6 +71,13 @@ h3{font-size:21px;letter-spacing:-.01em;line-height:1.25}
 .goals dt{font-weight:700;font-size:25px;letter-spacing:-.02em;color:var(--yellow)}
 .goals dd{margin:4px 0 0;color:#d8d5cb;max-width:36em}
 .goals .aside{margin-top:22px;color:#b5b2a8;max-width:26em}
+/* the Assistant: yellow is the person, blue is Edizzo, as in the app */
+.ask{background:var(--blue);padding:104px 0}
+.ask .cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px 72px;align-items:start}
+.ask p{margin-top:22px;max-width:29em;font-size:20px}.ask p+p{margin-top:14px}.ask p.small{font-size:16px;margin-top:26px}
+.ask dl{display:grid;gap:30px}
+.ask dt{width:fit-content;max-width:100%;background:var(--yellow);font-weight:600;font-size:20px;line-height:1.35;padding:13px 20px;border-radius:16px 16px 16px 4px}
+.ask dd{margin:10px 0 0 20px;font-size:18px;max-width:30em}
 /* privacy */
 .kit{background:var(--paper);padding:104px 0}
 .kit .intro{font-size:21px;max-width:33em;margin-top:22px}
@@ -83,7 +90,7 @@ h3{font-size:21px;letter-spacing:-.01em;line-height:1.25}
 .capt{margin:80px 0 0}
 .capt img{display:block;width:100%;height:auto;border-radius:14px}
 .capt figcaption{margin-top:12px;font-size:16px}
-.home{background:var(--blue);padding:104px 0}
+.home{background:var(--bench);color:var(--paper);padding:104px 0}
 .home p{font-size:21px;max-width:33em;margin-top:26px}
 .home p+p{margin-top:16px}
 /* get */
@@ -93,7 +100,7 @@ h3{font-size:21px;letter-spacing:-.01em;line-height:1.25}
 .pair ul{padding-left:1.1em}
 .pair .btn{margin-top:20px}
 footer{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:16px;font-weight:600}
-@media(max-width:800px){.lead,.goals .cols,.pair,.parts,.steps li{grid-template-columns:minmax(0,1fr)}.steps,.goals,.kit,.home,.last{padding-block:72px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.parts,.capt{margin-top:56px}.bench{padding:22px 20px}.top nav{gap:18px}.steps li{padding-left:66px}}
+@media(max-width:800px){.lead,.goals .cols,.ask .cols,.pair,.parts,.steps li{grid-template-columns:minmax(0,1fr)}.steps,.ask,.goals,.kit,.home,.last{padding-block:72px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.parts,.capt{margin-top:56px}.bench{padding:22px 20px}.top nav{gap:18px}.steps li{padding-left:66px}}
 @media(max-width:480px){.top nav a[href="#templates"]{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -119,13 +126,13 @@ footer{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:16px;font-weight:600}
     <nav aria-label="Page"><a href="#templates">Templates</a><a href="GUIDE.html">Guide</a><a href="#download">Download</a></nav>
   </header>
   <main>
-  <h1>Cut the words,<br>cut the video.</h1>
+  <h1>Finish the video<br>you keep putting off.</h1>
   <div class="lead">
-    <p>Edizzo writes down what was said, marks the parts worth cutting, and waits for you to decide. It runs on your own computer.</p>
-    <div class="get"><div class="btns"><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.3.0/Edizzo-0.3.0-Setup.exe">Download for Windows</a><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.3.0/Edizzo-0.3.0-arm64.dmg">Download for Mac</a></div><span class="small">Free early test version 0.3.0. Windows is 271 MB. Mac is 450 MB, for Apple silicon only.</span><span class="small">The Mac app isn't signed or checked by Apple yet, so macOS will warn you or say it "is damaged". <a href="GUIDE.html#install">How to open it</a></span></div>
+    <p>Edizzo finds the ums, the pauses and the restarts for you. You choose what goes, and cutting it is as easy as deleting a word.</p>
+    <div class="get"><div class="btns"><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.3.0/Edizzo-0.3.0-Setup.exe">Download for Windows</a><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.3.0/Edizzo-0.3.0-arm64.dmg">Download for Mac</a></div><span class="small">Free early test version. No account, no watermark. Windows 271 MB, Mac 450 MB (Apple silicon only).</span><span class="small">The Mac app isn't signed or checked by Apple yet, so macOS will warn you or say it "is damaged". <a href="GUIDE.html#install">How to open it</a></span></div>
   </div>
   <section class="bench dark" aria-label="Try it">
-    <div class="benchhead"><p>Try it: click any word to cut it. The blue lines are Edizzo's suggestions.</p><button class="apply" type="button">Apply all suggestions</button></div>
+    <div class="benchhead"><p>Try it: click a word to cut it from the video. The blue lines are what Edizzo would cut.</p><button class="apply" type="button">Apply all suggestions</button></div>
     <div class="words" id="words"></div>
     <div class="strip" id="strip" aria-hidden="true"></div>
     <div class="time"><span aria-live="polite" id="len"></span><span>A sample to play with, not the app itself.</span></div>
@@ -133,27 +140,40 @@ footer{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:16px;font-weight:600}
 </div></div>
 
 <section class="steps"><div class="wrap">
-  <h2>From raw clips to a finished video</h2>
+  <h2>The slow part is done when you sit down</h2>
   <ol>
-    <li><h3>Drop in your videos</h3><p>Say what you want to make and pick a size: YouTube, Shorts and TikTok, square, Instagram, or your own. Edizzo only reads your files. It never changes or moves them.</p></li>
-    <li><h3>Look through the suggestions</h3><p>Edizzo proposes cuts, captions, zooms and music, each with a preview. Apply one, skip it, or ask in your own words, such as "cut the ums". You can undo everything.</p></li>
-    <li><h3>Finish by hand and export</h3><p>There's a full timeline underneath: trim, split, add titles, photos, sound and transitions. Your own edits always win over Edizzo's.</p></li>
+    <li><h3>Start with a draft, not an empty timeline</h3><p>Drop in your clips and say what you're making. Edizzo writes down every word and comes back with cuts, captions, zooms and music for you to look through.</p></li>
+    <li><h3>Stay the editor</h3><p>See what each suggestion does before you say yes. Take the ones you like, skip the rest, and undo anything. Your own edits always win over Edizzo's.</p></li>
+    <li><h3>Finish it in one place</h3><p>When you want full control, there's a complete timeline underneath. Then export the right shape for YouTube, Shorts, TikTok or Instagram, up to 4K.</p></li>
   </ol>
 </div></section>
 
-<section class="goals dark"><div class="wrap cols">
-  <div><h2>What do you want to make?</h2><p class="aside">Edizzo asks this when you start a project, then prepares the edit to suit.</p></div>
+<section class="ask"><div class="wrap cols">
+  <div><h2>Say it, and it's done</h2>
+    <p>You don't have to know where a button is. Tell the Assistant what you want in your own words, and it does the work with the same tools you have.</p>
+    <p>It shows you each step, and one Undo takes back every edit it made.</p>
+    <p class="small">The Assistant uses Claude. If you have a Claude plan, Edizzo can use the Claude Code you're signed in to, so you don't need a key, and what you ask counts towards your plan. The rest of Edizzo works without it.</p></div>
   <dl>
-    <div><dt>Clean up my talking video</dt><dd>Cut the pauses and the ums, clean the voice, add captions.</dd></div>
-    <div><dt>Make short clips from a long video</dt><dd>The best moments, reframed upright, with captions.</dd></div>
-    <div><dt>Edit a vlog or b-roll montage</dt><dd>Your best shots, cut to the beat of the music.</dd></div>
-    <div><dt>Just let me edit</dt><dd>Your clips in order on a timeline, and nothing done for you.</dd></div>
+    <div><dt>Cut the slow start</dt><dd>Your video opens where you get to the point.</dd></div>
+    <div><dt>The captions say Edizo, it should be Edizzo</dt><dd>Put right everywhere it's written, not one caption at a time.</dd></div>
+    <div><dt>Put calm music under it</dt><dd>A track is in place, and it gets quieter whenever someone speaks.</dd></div>
+    <div><dt>Make three Shorts and export the video</dt><dd>It starts on both while you carry on.</dd></div>
+  </dl>
+</div></section>
+
+<section class="goals dark"><div class="wrap cols">
+  <div><h2>What would you like to get done?</h2><p class="aside">Edizzo asks when you start, then prepares the edit to suit.</p></div>
+  <dl>
+    <div><dt>Sound like you on your best day</dt><dd>For talking videos: the pauses and ums come out, your voice is cleaned up and captions go on.</dd></div>
+    <div><dt>Get more posts out of one recording</dt><dd>Edizzo looks for the strongest moments in a long video, turns them upright and adds captions.</dd></div>
+    <div><dt>Turn a day of clips into one video</dt><dd>For vlogs and b-roll: your best shots, cut to the beat of the music.</dd></div>
+    <div><dt>Do it all yourself</dt><dd>Your clips in order on a timeline, and nothing done for you.</dd></div>
   </dl>
 </div></section>
 
 <section class="kit" id="templates"><div class="wrap">
-  <h2>Start from a template</h2>
-  <p class="intro">Drop your clips in and type a few words. Edizzo makes the cards, titles, captions, cuts and music, and all of it stays yours to change. There are ten, and you can save your own.</p>
+  <h2>Look polished without being a designer</h2>
+  <p class="intro">Pick a template, drop your clips in and type a few words. The titles, captions, cuts and music are done, and all of it stays yours to change. Start from one of ten, or save your own and next week's video is half made.</p>
   <ul class="cards">
     <li><img src="t-workshop.webp" alt="" width="472" height="320" loading="lazy"><span>Workshop</span></li>
     <li><img src="t-straight-talk.webp" alt="" width="472" height="320" loading="lazy"><span>Straight talk</span></li>
@@ -164,33 +184,34 @@ footer{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:16px;font-weight:600}
     <li><img src="t-postcards.webp" alt="" width="472" height="320" loading="lazy"><span>Postcards</span></li>
     <li><img src="t-kitchen-card.webp" alt="" width="472" height="320" loading="lazy"><span>Kitchen card</span></li>
   </ul>
-  <figure class="capt"><img src="captions.webp" alt="Edizzo's caption styles: many looks for the same words" width="1808" height="721" loading="lazy"><figcaption>Some of the 66 caption styles. Edizzo picks out the word that matters, and sounds can land on it.</figcaption></figure>
+  <figure class="capt"><img src="captions.webp" alt="Edizzo's caption styles: many looks for the same words" width="1808" height="721" loading="lazy"><figcaption>Get your point across with the sound off. There are 66 caption styles, and Edizzo picks out the word that matters.</figcaption></figure>
   <dl class="parts">
-    <div><dt>One look for the whole video</dt><dd>Twelve sets of captions, titles, icons, transitions and sounds that go together, put on in one click.</dd></div>
-    <div><dt>Your brand</dt><dd>Save your logo, colours and fonts once, then use them on any video.</dd></div>
-    <div><dt>Text that shows things</dt><dd>56 layouts: counting numbers, bar charts, scores, chats, polls, a recipe card and more.</dd></div>
-    <div><dt>Split screen</dt><dd>Put a photo or video beside your main video, on any side, as wide as you like.</dd></div>
-    <div><dt>Picture and sound</dt><dd>56 filters, 52 transitions, keyframes, noise reduction, voice-over, and music and effects made for Edizzo.</dd></div>
-    <div><dt>Your keys</dt><dd>Edizzo's shortcuts, CapCut's or Premiere Pro's, or set your own.</dd></div>
+    <div><dt>Everything matches, in one click</dt><dd>Twelve sets give your captions, titles, icons, transitions and sounds the same style.</dd></div>
+    <div><dt>People know it's yours</dt><dd>Save your logo, colours and fonts once, and put them on every video you make.</dd></div>
+    <div><dt>Explain it without another app</dt><dd>Show a number counting up, a bar chart, a chat or a recipe card. There are 56 layouts to type into.</dd></div>
+    <div><dt>Show it while you talk about it</dt><dd>Split the screen and put a photo or video beside you, on any side.</dd></div>
+    <div><dt>Sound clearer than the room you were in</dt><dd>Take out background noise, bring your voice forward and even out the loudness.</dd></div>
+    <div><dt>No hunting for music</dt><dd>22 songs and 84 sound effects, made for Edizzo, are already inside.</dd></div>
+    <div><dt>Nothing to relearn</dt><dd>Coming from CapCut or Premiere Pro? Keep the shortcuts your hands already know.</dd></div>
+    <div><dt>Give it a finished look</dt><dd>56 filters, drawn on your own picture so you can compare them, 52 transitions, effects and stickers.</dd></div>
   </dl>
 </div></section>
 
-<section class="home"><div class="wrap">
+<section class="home dark"><div class="wrap">
   <h2>Your videos stay on your computer</h2>
-  <p>Edizzo prepares, edits and exports on your own machine. After it downloads its speech model once, it works without the internet.</p>
-  <p>For bigger requests you can turn on Claude. If you have a Claude plan, Edizzo uses the Claude Code you're signed in to on your computer, so you don't need a key.</p>
-  <p>Then ask the Assistant in your own words: "add calm music", "make the captions big and yellow", "make three Shorts", "export it". It uses the same tools you do, shows each step, and one Undo takes back everything it changed.</p>
-  <p>When you ask, the words that were said and small still pictures are sent to Claude to answer you. Nothing is sent to it unless you choose that.</p>
+  <p>There's nothing to upload and no account to make. Once Edizzo has downloaded its speech model, you can edit on a plane.</p>
+  <p>Edizzo only reads your files. It never changes or moves them, so you can try anything.</p>
+  <p>If you turn on Claude, the words that were said and small still pictures are sent to it to answer you, never your video files. It's off until you choose it.</p>
 </div></section>
 
 <section class="last" id="download"><div class="wrap">
-  <h2>Try the early version</h2>
+  <h2>Start with one short video</h2>
   <div class="pair">
     <div><h3>Windows 10 or 11, 64-bit</h3><p>If Windows says "Windows protected your PC", click <strong>More info</strong>, then <strong>Run anyway</strong>. It says this because this early version isn't signed yet.</p><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.3.0/Edizzo-0.3.0-Setup.exe">Download for Windows</a></div>
-    <div><h3>Mac with Apple silicon</h3><p>For M1 and newer, on macOS 13 or later. Intel Macs aren't supported. You need about 4 GB of free space, as Edizzo downloads its speech model (about 1.6 GB) once.</p><p>This early test version isn't signed with an Apple Developer ID or checked by Apple. macOS will block it or warn you, and may say Edizzo "is damaged". <a href="GUIDE.html#install">The guide shows how to open it</a>.</p><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.3.0/Edizzo-0.3.0-arm64.dmg">Download for Mac</a></div>
-    <div><h3>What you need</h3><p>About 4 GB of free space, and the internet for your first project, to download the 1.6 GB speech model once.</p></div>
-    <div><h3>Good to know</h3><p>Transcripts and captions work in English only for now. Things will break: use <strong>Feedback</strong> inside the app to say what happened.</p></div>
-    <div><h3>Staying up to date</h3><p>From version 0.2.0, <strong>Settings</strong> in the app finds new versions and gets them when you ask. If you have 0.1.0, install 0.3.0 over it. Your projects stay as they are.</p></div>
+    <div><h3>Mac with Apple silicon</h3><p>For M1 and newer, on macOS 13 or later. Intel Macs aren't supported.</p><p>This early test version isn't signed with an Apple Developer ID or checked by Apple. macOS will block it or warn you, and may say Edizzo "is damaged". <a href="GUIDE.html#install">The guide shows how to open it</a>.</p><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.3.0/Edizzo-0.3.0-arm64.dmg">Download for Mac</a></div>
+    <div><h3>Before you start</h3><p>You need about 4 GB of free space, and the internet for your first project, to download the 1.6 GB speech model once.</p></div>
+    <div><h3>It's early</h3><p>Transcripts and captions work in English only for now, and some things will break. Press <strong>Feedback</strong> in the app and say what happened: it decides what gets fixed next.</p></div>
+    <div><h3>Already have Edizzo?</h3><p>Open <strong>Settings</strong>, then <strong>Updates</strong>, to get the newest version. If you have 0.1.0, download it here and install it over the old one. Your projects stay as they are.</p></div>
   </div>
   <footer><a href="GUIDE.html">Guide to your first edit</a><a href="https://github.com/ehoneahobed/edizzo-downloads/releases">All versions</a></footer>
 </div></section>

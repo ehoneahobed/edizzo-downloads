@@ -1,8 +1,10 @@
 # Edizzo downloads
 
-Edizzo turns your videos into a finished edit and short clips on your own computer, and lets
-you change anything by hand or by asking. This is an early test version: things will break,
-and your notes are what make it better.
+Finish the video you keep putting off. Edizzo finds the ums, the pauses and the best moments for
+you, and cutting one is as easy as deleting a word. Every decision stays yours, and your videos
+stay on your computer. [See what it does](https://ehoneahobed.github.io/edizzo-downloads/).
+
+This is an early test version: things will break, and your notes are what make it better.
 
 ## Download
 
