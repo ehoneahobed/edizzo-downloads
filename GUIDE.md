@@ -31,7 +31,7 @@ If macOS won't open it:
   xattr -dr com.apple.quarantine /Applications/Edizzo.app
   ```
 
-  Then open Edizzo again. The person who sent you the app will tell you if you need this.
+  Then open Edizzo again.
 
 ## Install on Windows
 
@@ -98,6 +98,9 @@ lists every key.
 Edizzo suggests edits without any AI service. For bigger requests in your own words ("make
 the intro punchier") and for the **Assistant**, press **Settings** (top right, or ⌘,) and
 choose one under **AI and Claude**:
+
+On a Mac with version 0.1.0, open **Edizzo > AI settings…** instead. It has the key and **On this
+Mac**; your Claude plan comes with the next Mac version.
 
 - **Your Claude plan, no key:** install [Claude Code](https://code.claude.com/docs) on this
   computer and sign in to it, then tick **Use my Claude Code**. Edizzo starts that program for
