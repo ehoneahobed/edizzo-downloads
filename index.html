@@ -71,6 +71,17 @@ h3{font-size:21px;letter-spacing:-.01em;line-height:1.25}
 .goals dd{margin:4px 0 0;color:#d8d5cb;max-width:36em}
 .goals .aside{margin-top:22px;color:#b5b2a8;max-width:26em}
 /* privacy */
+.kit{background:var(--paper);padding:104px 0}
+.kit .intro{font-size:21px;max-width:33em;margin-top:22px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 22px;margin:48px 0 0;padding:0;list-style:none}
+.cards img{display:block;width:100%;height:auto;border-radius:6px;background:var(--bench)}
+.cards span{display:block;margin-top:8px;font-weight:600;font-size:16px}
+.parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 64px;margin-top:80px}
+.parts dt{font-weight:700;font-size:25px;letter-spacing:-.02em}
+.parts dd{margin:4px 0 0;max-width:32em}
+.capt{margin:80px 0 0}
+.capt img{display:block;width:100%;height:auto;border-radius:14px}
+.capt figcaption{margin-top:12px;font-size:16px}
 .home{background:var(--blue);padding:104px 0}
 .home p{font-size:21px;max-width:33em;margin-top:26px}
 .home p+p{margin-top:16px}
@@ -81,7 +92,8 @@ h3{font-size:21px;letter-spacing:-.01em;line-height:1.25}
 .pair ul{padding-left:1.1em}
 .pair .btn{margin-top:20px}
 footer{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:16px;font-weight:600}
-@media(max-width:800px){.lead,.goals .cols,.pair,.steps li{grid-template-columns:minmax(0,1fr)}.steps,.goals,.home,.last{padding-block:72px}.bench{padding:22px 20px}.top nav{gap:18px}.steps li{padding-left:66px}}
+@media(max-width:800px){.lead,.goals .cols,.pair,.parts,.steps li{grid-template-columns:minmax(0,1fr)}.steps,.goals,.kit,.home,.last{padding-block:72px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.parts,.capt{margin-top:56px}.bench{padding:22px 20px}.top nav{gap:18px}.steps li{padding-left:66px}}
+@media(max-width:480px){.top nav a[href="#templates"]{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -103,13 +115,13 @@ footer{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:16px;font-weight:600}
 <circle cx="248" cy="-22" r="15"/>
 </g>
 </svg></a>
-    <nav aria-label="Page"><a href="GUIDE.html">Guide</a><a href="#download">Download</a></nav>
+    <nav aria-label="Page"><a href="#templates">Templates</a><a href="GUIDE.html">Guide</a><a href="#download">Download</a></nav>
   </header>
   <main>
   <h1>Cut the words,<br>cut the video.</h1>
   <div class="lead">
     <p>Edizzo writes down what was said, marks the parts worth cutting, and waits for you to decide. It runs on your own computer.</p>
-    <div class="get"><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.1.0/Edizzo-0.1.0-Setup.exe">Download for Windows</a><span class="small">Free early test version, 267 MB. Mac version coming soon.</span></div>
+    <div class="get"><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.2.0/Edizzo-0.2.0-Setup.exe">Download for Windows</a><span class="small">Free early test version, 271 MB. Mac version coming soon.</span></div>
   </div>
   <section class="bench dark" aria-label="Try it">
     <div class="benchhead"><p>Try it: click any word to cut it. The blue lines are Edizzo's suggestions.</p><button class="apply" type="button">Apply all suggestions</button></div>
@@ -138,19 +150,45 @@ footer{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:16px;font-weight:600}
   </dl>
 </div></section>
 
+<section class="kit" id="templates"><div class="wrap">
+  <h2>Start from a template</h2>
+  <p class="intro">Drop your clips in and type a few words. Edizzo makes the cards, titles, captions, cuts and music, and all of it stays yours to change. There are ten, and you can save your own.</p>
+  <ul class="cards">
+    <li><img src="t-workshop.webp" alt="" width="472" height="320" loading="lazy"><span>Workshop</span></li>
+    <li><img src="t-straight-talk.webp" alt="" width="472" height="320" loading="lazy"><span>Straight talk</span></li>
+    <li><img src="t-countdown.webp" alt="" width="472" height="320" loading="lazy"><span>Countdown</span></li>
+    <li><img src="t-before-after.webp" alt="" width="472" height="320" loading="lazy"><span>Before and after</span></li>
+    <li><img src="t-day-in-my-life.webp" alt="" width="472" height="320" loading="lazy"><span>A day in my life</span></li>
+    <li><img src="t-shop-window.webp" alt="" width="472" height="320" loading="lazy"><span>Shop window</span></li>
+    <li><img src="t-postcards.webp" alt="" width="472" height="320" loading="lazy"><span>Postcards</span></li>
+    <li><img src="t-kitchen-card.webp" alt="" width="472" height="320" loading="lazy"><span>Kitchen card</span></li>
+  </ul>
+  <figure class="capt"><img src="captions.webp" alt="Edizzo's caption styles: many looks for the same words" width="1808" height="721" loading="lazy"><figcaption>Some of the 66 caption styles. Edizzo picks out the word that matters, and sounds can land on it.</figcaption></figure>
+  <dl class="parts">
+    <div><dt>One look for the whole video</dt><dd>Twelve sets of captions, titles, icons, transitions and sounds that go together, put on in one click.</dd></div>
+    <div><dt>Your brand</dt><dd>Save your logo, colours and fonts once, then use them on any video.</dd></div>
+    <div><dt>Text that shows things</dt><dd>56 layouts: counting numbers, bar charts, scores, chats, polls, a recipe card and more.</dd></div>
+    <div><dt>Split screen</dt><dd>Put a photo or video beside your main video, on any side, as wide as you like.</dd></div>
+    <div><dt>Picture and sound</dt><dd>56 filters, 52 transitions, keyframes, noise reduction, voice-over, and music and effects made for Edizzo.</dd></div>
+    <div><dt>Your keys</dt><dd>Edizzo's shortcuts, CapCut's or Premiere Pro's, or set your own.</dd></div>
+  </dl>
+</div></section>
+
 <section class="home"><div class="wrap">
   <h2>Your videos stay on your computer</h2>
   <p>Edizzo prepares, edits and exports on your own machine. After it downloads its speech model once, it works without the internet.</p>
-  <p>You can choose to use Claude for bigger requests. Then the words that were said and small still pictures are sent to answer them. Nothing is sent unless you choose that.</p>
+  <p>For bigger requests you can turn on Claude. If you have a Claude plan, Edizzo uses the Claude Code you're signed in to on your computer, so you don't need a key.</p>
+  <p>Then the words that were said and small still pictures are sent to Claude to answer you. Nothing is sent to it unless you choose that.</p>
 </div></section>
 
 <section class="last" id="download"><div class="wrap">
   <h2>Try the early version</h2>
   <div class="pair">
-    <div><h3>Windows 10 or 11, 64-bit</h3><p>If Windows says "Windows protected your PC", click <strong>More info</strong>, then <strong>Run anyway</strong>. It says this because this early version isn't signed yet.</p><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.1.0/Edizzo-0.1.0-Setup.exe">Download for Windows</a></div>
+    <div><h3>Windows 10 or 11, 64-bit</h3><p>If Windows says "Windows protected your PC", click <strong>More info</strong>, then <strong>Run anyway</strong>. It says this because this early version isn't signed yet.</p><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.2.0/Edizzo-0.2.0-Setup.exe">Download for Windows</a></div>
     <div><h3>Mac with Apple silicon</h3><p>Coming soon, for M1 and newer on macOS 13 or later.</p></div>
     <div><h3>What you need</h3><p>About 4 GB of free space, and the internet for your first project, to download the 1.6 GB speech model once.</p></div>
     <div><h3>Good to know</h3><p>Transcripts and captions work in English only for now. Things will break: use <strong>Feedback</strong> inside the app to say what happened.</p></div>
+    <div><h3>Staying up to date</h3><p>From version 0.2.0, <strong>Settings</strong> in the app finds new versions and gets them when you ask. If you have 0.1.0, install this one over it. Your projects stay as they are.</p></div>
   </div>
   <footer><a href="GUIDE.html">Guide to your first edit</a><a href="https://github.com/ehoneahobed/edizzo-downloads/releases">All versions</a></footer>
 </div></section>

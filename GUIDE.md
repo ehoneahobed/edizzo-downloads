@@ -47,14 +47,14 @@ What's different on Windows:
 
 - Shortcuts use **Ctrl** where this guide says **⌘**: Ctrl+Z undoes, Ctrl+K asks, Ctrl+F
   finds. The app shows Windows' keys everywhere.
-- The menus are **File**, **Edit**, **View**, **Window** and **Help**. AI settings are in
-  **File > AI settings…** (Ctrl+,), About is at the end of **Help**.
+- The menus are **File**, **Edit**, **View**, **Window** and **Help**. Settings are in
+  **File > Settings…** (Ctrl+,), About is at the end of **Help**.
 - Exports go to **Videos > Edizzo Exports**.
 - Preparing a project (the transcript especially) is slower than on a Mac, most of all
   without an NVIDIA graphics card. Try a short video first.
 - Exports use your graphics card's encoder (NVIDIA, Intel or AMD), or Windows' own.
-- The free AI that runs on the computer (**On this PC**) isn't on Windows yet. Claude with
-  your own key works; the key is kept in Windows Credential Manager.
+- The free AI that runs on the computer isn't on Windows yet. Claude works, with your own
+  Claude plan or a key; a key is kept in Windows Credential Manager.
 - Logs are in `%APPDATA%\Edizzo\logs` (**Help > Show logs** opens them).
 
 ## Your first edit (about 5 minutes)
@@ -66,8 +66,8 @@ What's different on Windows:
    (YouTube, Shorts and TikTok, Square, Instagram, or your own).
 3. Wait while Edizzo prepares the project. The first time, it downloads the
    speech-to-text model (about 1.6 GB). Later projects skip that step.
-4. Look through the suggestions on the right. Press **1** to apply the best one, or
-   **Apply all good suggestions** at the top. **⌘Z** undoes anything.
+4. Press **Review suggestions** at the top. Tick the ones you want in the list on the right and
+   press **Apply ticked**, or open one to preview it or apply just that one. **⌘Z** undoes anything.
 5. Edit by hand on the timeline: drag the clip edges, **S** splits at the playhead,
    **Delete** removes. Add text, photos, sounds and music from the tool rail on the left.
 6. Press **⌘K** and ask in your own words, for example "cut the ums", "zoom in 2x" or
@@ -78,12 +78,31 @@ What's different on Windows:
 **Help > Getting started tips** shows the tour again, and **Help > Keyboard shortcuts**
 lists every key.
 
-## AI (optional)
+## Templates, captions and your own look
 
-Edizzo suggests edits without any AI service. For open requests in ⌘K ("make the intro
-punchier"), open **Edizzo > AI settings…** (⌘,) and choose one:
+- **Start from a template.** On Home, choose one of ten (a how-to, a countdown, before and
+  after, a recipe and more), drop your clips in and type a few words. Edizzo makes the video
+  and you can change everything in it.
+- **Save your own.** When a video turns out well, save it as a template from the project's
+  menu or after an export, and fill it again with new clips.
+- **Captions:** open **Captions** on the tool rail. There are 66 styles; point at one to see
+  it move. Click a word to make it stand out, and add sounds that land on the words.
+- **Text:** 56 ready layouts, such as counting numbers, bar charts, chats and polls.
+- **Sets:** captions, titles, icons, transitions and sounds that go together, put on the whole
+  video in one click.
+- **Your brand:** save your logo, colours and fonts once, then use them on any video.
+- **Split screen:** add a photo or video, then choose which side of the picture it fills.
 
-- **Claude:** paste your own Anthropic API key. It's kept in your Mac's Keychain.
+## Using Claude (optional)
+
+Edizzo suggests edits without any AI service. For bigger requests in your own words ("make
+the intro punchier") and for the **Assistant**, press **Settings** (top right, or ⌘,) and
+choose one under **AI and Claude**:
+
+- **Your Claude plan, no key:** install [Claude Code](https://code.claude.com/docs) on this
+  computer and sign in to it, then tick **Use my Claude Code**. Edizzo starts that program for
+  you and never sees your sign-in. What you ask counts towards your plan's usage.
+- **A Claude API key:** paste your own. It's kept in your Mac's Keychain.
 - **On this Mac:** click **Get it** (about 2.3 GB, once). It's private and works offline,
   but it's less capable.
 
@@ -105,14 +124,22 @@ If Edizzo misbehaves, **Help > Show logs** opens the log folder.
 
 ## New versions
 
-New versions are put on the [downloads page](https://ehoneahobed.github.io/edizzo-downloads/#download). Install one over the old one: your
-projects stay as they are.
+**Settings > Updates** shows your version. Edizzo looks for a newer one once a day and tells
+you; **Check for updates** looks right away. Press **Download**, then **Close Edizzo and
+install**, and follow the setup (on a Mac, drag Edizzo into Applications). Nothing is
+downloaded or installed until you ask, and your projects stay as they are.
+
+Version 0.1.0 can't do this yet: get the next one from the
+[downloads page](https://ehoneahobed.github.io/edizzo-downloads/#download) and install it over
+the old one.
 
 ## Privacy
 
 - Your videos, photos, sounds, transcripts and projects stay on your Mac.
 - If you turn on Claude, the words that were said and small still frames are sent to
   Anthropic to answer your requests. File paths and people's names are not sent.
+- Once a day Edizzo checks whether a new version is out. That only reads a small
+  list; nothing about you is sent, and you can turn it off in Settings.
 - Feedback leaves your Mac only when you send it yourself.
 
 **Help > Privacy** says the same in the app.
@@ -124,7 +151,7 @@ projects stay as they are.
 - On a Mac, Apple silicon only. Windows is newer and less tested than the Mac.
 - There is no sample project yet: bring a few of your own videos (a talk, an interview, a
   vlog or an event works best).
-- Updates are downloaded by hand. They don't install themselves yet.
+- Updates don't install themselves: you press Download, then follow the setup.
 - Long videos (over an hour) take a while to prepare the first time.
 
 ## Removing Edizzo from Windows
