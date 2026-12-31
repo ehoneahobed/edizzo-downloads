@@ -5,7 +5,7 @@ ums, the pauses and the best moments, and shows you what it would do before it d
 change anything by hand or by asking. This is an early version: things will break, and your notes
 are what make it better.
 
-This guide is for version 0.4.0, on Windows and the Mac.
+This guide is for version 0.4.1, on Windows and the Mac.
 
 **Start here:** [Install](#install) · [Your first edit](#your-first-edit-about-5-minutes)
 
@@ -275,7 +275,7 @@ the old one.
   languages can still be edited by hand.
 - On a Mac, Apple silicon only.
 - Recording is on the Mac only.
-- What is new in 0.4.0 hasn't been tried on a Windows PC yet. If it gives you trouble, install 0.3.0 from
+- What is new since 0.3.0 hasn't been tried on a Windows PC yet. If it gives you trouble, install 0.3.0 from
   [all versions](https://github.com/ehoneahobed/edizzo-downloads/releases) and tell us what happened.
 - Edit for me is newest and has been tried most on screen lessons. Watch what it made before you publish.
 - The app isn't signed by Apple or Microsoft yet, so your computer warns you the first time.
