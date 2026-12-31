@@ -10,8 +10,8 @@ This is an early test version: things will break, and your notes are what make i
 
 | Your computer | File |
 |---|---|
-| Windows 10 or 11, 64-bit | [Edizzo-0.4.0-Setup.exe](https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.4.0/Edizzo-0.4.0-Setup.exe) |
-| Mac with Apple silicon (M1 or newer), macOS 13 or later | [Edizzo-0.4.0-arm64.dmg](https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.4.0/Edizzo-0.4.0-arm64.dmg) |
+| Windows 10 or 11, 64-bit | [Edizzo-0.4.0-Setup.exe](https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.4.0/Edizzo-0.4.0-Setup.exe) (288 MB) |
+| Mac with Apple silicon (M1 or newer), macOS 13 or later | [Edizzo-0.4.0-arm64.dmg](https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.4.0/Edizzo-0.4.0-arm64.dmg) (454 MB) |
 
 You need about 4 GB of free space, more for long recordings. The first project downloads a speech-to-text model
 (about 1.6 GB), once.
