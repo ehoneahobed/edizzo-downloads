@@ -1,0 +1,8 @@
+title: Edizzo
+exclude: [README.md]
+defaults:
+  - scope: {path: "GUIDE.md"}
+    values:
+      layout: default
+      title: "The guide | Edizzo"
+      description: "Install Edizzo, make your first edit, record a lesson, and find out what everything does."

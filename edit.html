@@ -1,0 +1,60 @@
+---
+layout: site
+tone: ""
+title: "Edit for me, and by the words | Edizzo"
+description: "Say who your video is for. Edizzo writes a plan with a reason for every step and shows the exact words it would cut. You say yes, and then it edits. Or cut it yourself, like a document."
+---
+<style>
+.ed-hero{padding:34px 0 clamp(68px,7.4vw,108px)}
+.ed-hero .say{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:28px 64px;align-items:end;padding-bottom:48px}
+.ed-hero h1{font-size:clamp(50px,7vw,100px)}
+.ed-ask{background:var(--yellow);border-radius:18px 18px 18px 4px;padding:16px 22px;width:fit-content;max-width:100%;font-weight:500;font-size:clamp(18px,1.6vw,21px);line-height:1.4}
+.ed-hero .ed-ask{margin:0 0 20px}
+.ed-why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 40px;align-items:start}
+.ed-why img{width:100%;border-radius:var(--r)}
+.ed-why h3{margin-top:18px}.ed-why p{margin-top:6px}
+.ed-said{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px 64px;align-items:start}
+.ed-said blockquote{margin:0;font:600 clamp(24px,2.7vw,38px)/1.25 "Funnel Display",sans-serif;letter-spacing:-.012em;text-wrap:pretty}
+.ed-said blockquote p+p{margin-top:.7em}
+.ed-len{display:grid;gap:10px;margin-top:28px}
+.ed-len div{background:var(--ink);color:#fff;border-radius:6px;padding:9px 14px;font-weight:500;white-space:nowrap}
+.ed-len div+div{background:var(--yellow);color:var(--ink);width:81.6%}
+.ed-list{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.ed-list li:nth-child(even){margin-left:clamp(0px,5vw,72px)}
+@media(max-width:900px){.ed-hero .say,.ed-said{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.ed-why{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="ed-hero"><div class="wrap">
+  <div class="say"><h1>Read the plan. Then say&nbsp;yes.</h1><p class="big">Handing your video to someone else is hard when you can't see what they'll do to it. Edit for me writes it all down first, and nothing changes until you agree. It uses your own Claude plan or key.</p></div>
+  <p class="ed-ask">New teachers in their first year. They should leave with three habits to try this week.</p>
+  <figure><div class="zoomed"><img class="shot" src="img/app-plan.webp" width="2400" height="1500" alt="Edizzo's plan for the lesson: what it is, who it's for, what they get from it, how it should feel, and the first cut with its reason, beside the video before editing"></div>
+  <figcaption>That was all we typed. This is the plan Edizzo came back with, for a made-up lesson.</figcaption></figure>
+</div></div>
+
+<section class="dark"><div class="wrap">
+  <div class="lede"><h2>A reason for every step</h2><p class="big">You see the exact words that would go, and the graphics as they'd look. Untick what you want to keep, or put the plan right in your own words.</p></div>
+  <div class="ed-why"><div><img src="img/edit-cuts.webp" width="1240" height="586" loading="lazy" alt="The plan's cuts with their reasons. Cut the first try at habit one: she says it again right after, clearly and complete. Cut the five ums: the advice sounds surer, and nothing she means is lost."><h3>It cuts what costs you viewers</h3><p>The false start and the ums go. The plan also says what it would keep: every example and every reason.</p></div>
+  <div><img src="img/edit-list.webp" width="1240" height="444" loading="lazy" alt="The plan's list: List the three habits beside her as she sums them up, and leave the list there while she says Pick one, try it this week. They can look at all three when she asks them to choose, or take a picture of it."><h3>It thinks about who is watching</h3><p>The list stays up while she asks them to pick one, so they can choose, or take a picture of it.</p></div></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="ed-said"><div><h2>Then it tells you what to check</h2>
+    <div class="ed-len"><div>Before, 1:15</div><div>After, 1:02</div></div></div>
+  <blockquote><p>The false start, the ums and the long waits are gone, and every example and reason is still there.</p><p>I placed the cuts by the times of the words and could not listen to them, so please hear 0:01, where "I'm Ama" now runs straight into "I help new teachers".</p></blockquote></div>
+  <figure style="margin-top:52px"><div class="zoomed"><img class="shot" src="img/app-done.webp" width="2400" height="1500" loading="lazy" alt="The lesson after Edit for me: a list of three habits beside the teacher, and every change listed with its reason in the Assistant"></div><figcaption>The same lesson after pressing Edit it, before we touched anything by hand. The words above are from Edizzo's own answer, shortened. Undo takes it all back.</figcaption></figure>
+</div></section>
+
+<section class="peach"><div class="wrap">
+  <div class="lede"><h2>Your hands on it, any time</h2><p class="big">Read your video instead of scrubbing through it. Select a sentence, press delete, and the picture and sound go with it.</p></div>
+  <figure class="film"><video data-phone="660 600" poster="img/c1-words.webp" width="1600" height="1000" muted loop playsinline preload="none" aria-label="A false start is selected in the transcript and deleted, and the timeline closes up"><source src="img/c1-words-phone.mp4" media="(max-width:640px)"><source src="img/c1-words.mp4"></video><button type="button">Play</button></figure>
+  <div class="cols"><div><h3>Cut too much?</h3><p>The words you cut stay in the transcript, in grey. Click them and bring back just that one.</p></div><div><h3>Clean up in one go</h3><p>Edizzo finds the ums and the long pauses. Tick the ones you agree with.</p></div><div><h3>A real timeline underneath</h3><p>Drag, split, layer and adjust when you want to do it yourself. Nothing is locked away.</p></div></div>
+</div></section>
+
+<section class="blue"><div class="wrap split">
+  <div><h2>Or just ask</h2><p class="big">The Assistant can do nearly everything you can. It shows each step, and you can undo what it did. Before it changes something you made by hand, it asks.</p></div>
+  <ul class="ed-list"><li class="ed-ask">add calm music</li><li class="ed-ask">the captions say Edizo, it should be Edizzo</li><li class="ed-ask">make three Shorts</li><li class="ed-ask">export it</li></ul>
+</div></section>
+
+<section><div class="wrap split"><h2>You decide how much AI</h2><div><p class="big" style="margin:0">Edit for me and the Assistant use Claude, through your own Claude plan or key. They get the words that were said and a few small still pictures, never your video or your sound.</p><p style="margin-top:18px">Cutting by the words, cleaning up ums and pauses, captions and Shorts all work without it. <a href="GUIDE.html#using-claude-optional">How to turn Claude on</a></p></div></div></section>
+
+<section class="yellow end"><div class="wrap"><h2>Give it the video you've been avoiding</h2><div><p class="big">Read the plan it writes. You can always say no.</p>{% include get.html %}<p class="fine"><a href="download.html">What you need, and how to open it the first time</a></p></div></div></section>

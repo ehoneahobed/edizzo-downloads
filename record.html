@@ -1,0 +1,145 @@
+---
+layout: site
+tone: "p"
+title: "Record your screen and yourself | Edizzo"
+description: "Press stop and your lesson already looks finished: a clean background, a smooth pointer and a zoom wherever you clicked. And you can still change all of it. For Mac and Windows."
+---
+<style>
+/* One take: press the red button and the recording settles into the finished picture. The recorded screen has the same place in both. */
+.rec-top{background:var(--peach);padding:30px 0 clamp(64px,7vw,104px)}
+.rec-top h1{font-size:clamp(46px,6.5vw,92px);line-height:.98;margin-bottom:30px}
+.take{display:grid;grid-template-columns:minmax(0,1fr) 262px;gap:20px 34px;align-items:center}
+.take .pic{position:relative;aspect-ratio:16/9}
+.take .pic>img{position:absolute;display:block}
+.take .ready{inset:0;width:100%;height:100%;border-radius:var(--r);transition:opacity .5s}
+.take .raw{left:10.83%;top:6.45%;width:78.34%;height:87.05%;border-radius:1.1%;transition:transform .75s cubic-bezier(.6,0,.2,1),opacity .45s .7s}
+.take .ctl{position:absolute;left:50%;bottom:-14px;width:max(min(600px,62%),min(350px,96%));transform:translateX(-50%);transition:opacity .2s}
+.take .ctl img{width:100%;border-radius:10px;box-shadow:0 10px 30px rgba(33,26,2,.28)}
+.take .ctl button{position:absolute;left:53.2%;top:50%;width:max(48px,11%);aspect-ratio:1;transform:translate(-50%,-50%);border:3px solid var(--red);border-radius:14px;background:none;cursor:pointer;animation:rec-ask 1.8s ease-out infinite}
+.take .ctl button:hover{background:rgba(255,90,79,.25)}
+.take .ctl button:focus-visible{outline:3px solid #fff;outline-offset:2px;animation:none}
+@keyframes rec-ask{0%{box-shadow:0 0 0 0 rgba(255,90,79,.75)}100%{box-shadow:0 0 0 22px rgba(255,90,79,0)}}
+.take.on .ready{opacity:0}
+.take.on .raw{transform:scale(1.1487);opacity:1;transition:transform .6s,opacity .2s}
+.take:not(.on) .raw{opacity:0}
+.take:not(.on) .ctl{opacity:0;visibility:hidden}
+.take .tell{display:grid}
+.take .tell>div{grid-area:1/1;align-self:center;transition:opacity .4s .5s}
+.take.on .after,.take:not(.on) .before{opacity:0;visibility:hidden;transition:none}
+.take .tell h2{font-size:30px;line-height:1.1;letter-spacing:-.015em}
+.take .tell p{margin-top:12px}
+.take .tell li{border-top:1px solid rgba(33,26,2,.25);padding:10px 0;line-height:1.35}
+.take .tell ul{margin-top:16px}
+.take .again{font:600 17px/1.3 "Funnel Sans",sans-serif;color:inherit;background:none;border:0;padding:8px 0;text-decoration:underline;text-underline-offset:.25em;cursor:pointer}
+.take .tell .fine{margin-top:20px;max-width:40em;color:#4a4020}
+/* what to record */
+.what dl{margin-top:30px}
+.what dl div{display:grid;grid-template-columns:7.2em 1fr;gap:16px;padding:14px 0;border-top:1px solid #45453f}
+.what dt{font-weight:600;color:var(--yellow)}.what dd{margin:0;color:var(--fog)}
+/* the script hangs from the top edge, where it is on the screen */
+.script{padding-top:0}
+.script .hang{width:min(1000px,100%);margin:0 auto clamp(56px,6vw,88px);border-radius:0 0 var(--r) var(--r)}
+.script .split p+p{margin-top:18px}
+/* the same second, four ways */
+.ways{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:44px 28px;align-items:end}
+.ways figure:nth-child(1),.ways figure:nth-child(4){grid-column:span 7}
+.ways figure:nth-child(2),.ways figure:nth-child(3){grid-column:span 5}
+.ways figure:nth-child(n+3){align-self:start}
+.ways img{border-radius:var(--r);width:100%}
+.ways figcaption{display:flex;gap:14px;align-items:center;color:var(--ink);font-size:18px;line-height:1.35}
+kbd{font:600 17px/1 "Funnel Display",sans-serif;display:inline-block;background:var(--ink);color:#fff;border-radius:7px;padding:9px 12px;white-space:nowrap}
+p kbd{font-size:15px;padding:4px 8px;border-radius:5px}
+.flow{margin-top:clamp(64px,7vw,104px)}
+.flow img{width:100%;border-radius:10px}
+.flow .split{align-items:center}
+/* the parts of a take */
+.parts{display:grid;grid-template-columns:minmax(0,1204fr) minmax(0,510fr);gap:22px;margin-bottom:clamp(72px,8vw,120px)}
+.parts img{width:100%;border-radius:var(--r)}
+.parts figure:nth-child(3){grid-column:1/-1}
+.parts figure:nth-child(3) img{height:58px;object-fit:cover;object-position:left;border-radius:8px}
+.parts b{color:#fff}
+.later{margin-top:clamp(64px,7vw,104px)}
+.later .shot{max-width:440px;justify-self:center}
+.later li{border-top:1px solid #45453f;padding:16px 0;color:var(--fog)}.later li b{display:block;color:#fff;font-size:20px}
+.later ul{margin-top:26px}
+@media(max-width:900px){
+ .take{grid-template-columns:minmax(0,1fr);gap:46px}
+ .take .tell>div{align-self:start}
+}
+@media(max-width:640px){
+ .take .pic{margin:0 -8px}
+ .ways{display:block}.ways figure+figure{margin-top:32px}
+ .parts figure:nth-child(3) img{height:44px}
+ .what dl div{grid-template-columns:6em 1fr}
+}
+@media(prefers-reduced-motion:reduce){.take .ctl button{animation:none}}
+</style>
+
+<div class="rec-top"><div class="wrap">
+  <h1>Press stop. <br>It already looks finished.</h1>
+  <div class="take" id="take">
+    <div class="pic">
+      <img class="ready" src="img/b-usual.webp" width="1600" height="900" alt="The finished picture: the spreadsheet on a soft peach background, with the teacher's camera in the corner">
+      <img class="raw" src="img/rec-screen.webp" width="2000" height="1250" alt="While recording: the spreadsheet fills the screen, with the script at the top, the recorder's bar at the bottom and the teacher's own picture in the corner">
+      <div class="ctl"><img src="img/record-bar.webp" width="880" height="112" alt="The recorder's bar: 1 minute 24, sound level, pause, stop, script, camera, start over and delete"><button type="button" aria-label="Stop and save"></button></div>
+    </div>
+    <div class="tell">
+      <div class="before"><h2>You're 1:24 into a lesson</h2><p>Your screen, your script and your own picture are all in front of you. Press the red button and see what's left.</p><p class="fine">This picture is put together from Edizzo's own windows, as they look on Windows, with the bar shown larger. The Mac's do the same job and look slightly different.</p></div>
+      <div class="after" tabindex="-1"><h2>That's your video</h2><ul><li>The script and the buttons are gone</li><li>Your screen has a clean background</li><li>Your camera has its own corner</li><li>The pointer moves smoothly, with a zoom wherever you clicked</li></ul><button class="again" type="button" hidden>Go back to the recording</button></div>
+    </div>
+  </div>
+</div></div>
+<script>
+(function(){var t=document.getElementById('take'),s=t.querySelector('.ctl button'),a=t.querySelector('.after');t.classList.add('on');t.querySelector('.again').hidden=false;
+s.addEventListener('click',function(){t.classList.remove('on');a.focus({preventScroll:true})});
+t.querySelector('.again').addEventListener('click',function(){t.classList.add('on');s.focus({preventScroll:true})})})();
+</script>
+
+<section class="dark what"><div class="wrap split flip">
+  <figure><img class="shot" src="img/rec-setup.webp" width="1400" height="1302" alt="The recorder before you start: Screen, Window, Area or Only you, a preview of the video, and switches for the camera, microphone and computer sound" loading="lazy"><figcaption>The recorder on Windows</figcaption></figure>
+  <div><h2>See the video before you record it</h2><p class="big">The preview shows how your lesson will look, and the green line tells you if your voice comes through.</p>
+  <dl><div><dt>Screen</dt><dd>When you move between programs</dd></div><div><dt>Window</dt><dd>When the rest of your desktop is nobody's business</dd></div><div><dt>Area</dt><dd>When only one part matters</dd></div><div><dt>Only you</dt><dd>When there is nothing to show but your face</dd></div></dl></div>
+</div></section>
+
+<section class="script"><div class="wrap">
+  <img class="hang" src="img/rec-prompter.webp" width="1360" height="460" alt="The script while recording. The line being spoken is yellow, the next ones are white, and below it says Following you, 2 of 6 points" loading="lazy">
+  <div class="lede"><h2>Your notes, right under the camera</h2><p class="big">You look at the people you teach, not down at your desk. The script follows your voice and never shows in the recording.</p></div>
+  <div class="split"><div><h3>Write lines, or only points</h3><p style="margin-top:8px">Read a line out, or write a point and say it in your own words. Go off on a story and the script waits until you're back.</p><p>Paste from Google Docs or Word, and your headings, lists and bold stay.</p><p>The listening happens on your computer. Nothing you say is sent anywhere. <a href="GUIDE.html#record-your-screen-and-yourself">Which languages it follows</a>.</p></div>
+  <figure><img class="shot" src="img/rec-script.webp" width="1400" height="1200" alt="Writing the script: a heading, six short points, and Follow my voice switched on" loading="lazy"><figcaption>Both pictures of the script are from Windows</figcaption></figure></div>
+</div></section>
+
+<section class="peach"><div class="wrap">
+  <div class="lede"><h2>Change the shot while you talk</h2><p class="big">Hold Ctrl and Alt, or Control and Option on a Mac, and press a number. This is one second of a lesson, four ways, and there are eight to choose from.</p></div>
+  <div class="ways">
+    <figure><img src="img/b-inset.webp" width="1600" height="900" alt="The teacher fills the picture, with her spreadsheet in the corner" loading="lazy"><figcaption><kbd>6</kbd>Look them in the eye for the part that matters</figcaption></figure>
+    <figure><img src="img/b-side.webp" width="1600" height="900" alt="The spreadsheet and the teacher next to each other" loading="lazy"><figcaption><kbd>5</kbd>Explain a chart, face to face</figcaption></figure>
+    <figure><img src="img/b-usual.webp" width="1600" height="900" alt="The whole spreadsheet, with the teacher in the corner" loading="lazy"><figcaption><kbd>1</kbd>Back to work, step by step</figcaption></figure>
+    <figure><img src="img/b-wide.webp" width="1600" height="900" alt="The spreadsheet nearly fills the picture, with the teacher small in the corner" loading="lazy"><figcaption><kbd>2</kbd>Let them read the numbers</figcaption></figure>
+  </div>
+  <div class="flow"><div class="split">
+    <div><h3>The doorbell rings. Pause.</h3><p style="margin-top:8px">A small bar pauses, starts over or stops. The keys work too, whichever program you're in: <kbd>P</kbd> to pause and go on, <kbd>R</kbd> to stop and save.</p></div>
+    <figure><img src="img/record-bar.webp" width="880" height="112" alt="The recorder's bar with the time, the sound level and buttons to pause, stop, hide the script, hide your own picture, start over and delete" loading="lazy"><figcaption>The bar on Windows</figcaption></figure>
+  </div></div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <div class="lede"><h2>Stopped doesn't mean&nbsp;settled</h2><p class="big">Edizzo keeps your screen, your camera and your sound apart. So you can change how the lesson looks without saying a word of it again.</p></div>
+  <div class="parts">
+    <figure><img src="img/record-screen.webp" width="1204" height="748" alt="The recorded screen on its own: a budget and a chart" loading="lazy"><figcaption><b>Your screen.</b> Zoom in, crop it, or put it on another background.</figcaption></figure>
+    <figure><img src="img/record-camera.webp" width="510" height="744" alt="The recorded camera on its own: the teacher, smiling" loading="lazy"><figcaption><b>Your camera.</b> Move it where it's not in the way.</figcaption></figure>
+    <figure><img src="img/record-sound.webp" width="2476" height="56" alt="The recorded sound on its own, as a wave on the timeline" loading="lazy"><figcaption><b>Your sound.</b> Your voice up, the computer down.</figcaption></figure>
+  </div>
+  <figure class="film"><video data-phone="760 796" poster="img/c2-layouts.webp" width="1600" height="1000" muted loop playsinline preload="none" aria-label="In Edizzo, three layouts are clicked one after the other and the recorded lesson changes each time"><source src="img/c2-layouts-phone.mp4" media="(max-width:640px)"><source src="img/c2-layouts.mp4"></video><button type="button">Play</button></figure>
+  <div class="split later">
+    <img class="shot" src="img/record-layouts.webp" width="636" height="920" alt="The Layout tab for a recording, with eight layouts from Usual to Screen only, and buttons to start or end the layout here" loading="lazy">
+    <div><h2>For a moment, or for the whole lesson</h2><ul><li><b>Forgot to switch while recording?</b>Go to that moment and pick the layout now.</li><li><b>Your face covers the button you talk about?</b>Drag your camera somewhere else on the picture.</li><li><b>Changed your mind again?</b>Undo it, or pick another. Your recording itself stays as it was.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="blue"><div class="wrap">
+  <div class="lede"><h2>Showed too much? Cover it.</h2><p class="big">Drag a box over a name, an amount or an address. Choose Follow it, and the box goes along when the page scrolls.</p></div>
+  <div class="zoomed"><img class="shot" src="img/record-hide.webp" width="2010" height="782" alt="Two amounts in the spreadsheet are blurred inside a yellow box, next to the choices Blur, Pixels and Solid" loading="lazy"></div>
+  <p style="margin-top:22px;max-width:44em">For passwords and anything else that must stay secret, choose Solid, because blurred text can sometimes be worked out. Watch the exported video before you share it. Your original recording still shows what's underneath.</p>
+</div></section>
+
+<section class="yellow end"><div class="wrap"><h2>Your next take could be the one</h2><div><p class="big">Record two minutes of something you know well, and press stop.</p>{% include get.html %}<p class="fine"><a href="download.html">What you need, and how to open it the first time</a></p></div></div></section>

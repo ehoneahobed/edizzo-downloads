@@ -1,291 +1,69 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Edizzo: you do the talking, Edizzo does the editing</title>
-<meta name="description" content="Record a lesson or bring a video you have. Edizzo plans the edit for the people who will watch, shows you every cut first, and makes it when you agree. For Windows and Mac.">
-<meta property="og:title" content="Edizzo: you do the talking, Edizzo does the editing">
-<meta property="og:description" content="It plans the edit, shows you every cut first, and makes it when you agree. Your videos stay on your computer. For Windows and Mac.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://ehoneahobed.github.io/edizzo-downloads/">
-<meta property="og:image" content="https://ehoneahobed.github.io/edizzo-downloads/share-3.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#ffc72e">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<style>
-:root{--yellow:#ffc72e;--ink:#211a02;--blue:#9ad7ea;--paper:#f4f2ec;--bench:#222220;--well:#1a1a19;--line:#4d4d47;--red:#ff5a4f;--slant:15deg}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{font:400 18px/1.55 "Avenir Next","Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--yellow)}
-.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
-.dark :focus-visible{outline-color:var(--yellow)}
-h1,h2{font-weight:800;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
-h1{font-size:clamp(42px,7.4vw,94px)}
-h2{font-size:clamp(34px,5vw,60px)}
-h3{font-size:21px;letter-spacing:-.01em;line-height:1.25}
-.top{display:flex;align-items:center;justify-content:space-between;padding:26px 0}
-.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:25px;letter-spacing:-.03em;text-decoration:none}
-.brand svg{width:46px;height:46px;display:block}.brand .word{width:auto;height:34px}
-.top nav{display:flex;gap:26px;font-weight:600;font-size:16px}
-.hero{padding-bottom:64px}
-.hero h1{margin:44px 0 38px;max-width:none}
-.lead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 56px;align-items:start;margin-bottom:52px}
-.lead p{font-size:21px;line-height:1.45;max-width:34em}
-.get{max-width:570px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
-.btn{display:inline-block;background:var(--ink);color:var(--yellow);font-weight:700;font-size:19px;text-decoration:none;padding:17px 46px 17px 28px;border-radius:8px;clip-path:polygon(0 0,100% 0,calc(100% - 17px) 100%,0 100%)}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn:hover{background:#3a2f08}
-.small{font-size:15px}
-/* steps */
-.steps{background:var(--paper);padding:104px 0}
-.steps ol{list-style:none;padding:0;margin-top:52px}
-.steps li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:12px 48px;padding:26px 0 26px 78px;position:relative}
-.steps li::before{content:"";position:absolute;left:6px;top:34px;width:46px;height:16px;background:var(--ink);transform:skewX(calc(var(--slant)*-1))}
-.steps li:nth-child(even)::before{background:#5fb5cf;width:32px}
-.steps li h3{font-size:27px}
-/* goals */
-.goals{background:var(--bench);color:var(--paper);padding:104px 0}
-.goals .cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px}
-.goals dl{display:grid;gap:30px}
-.goals dt{font-weight:700;font-size:25px;letter-spacing:-.02em;color:var(--yellow)}
-.goals dd{margin:4px 0 0;color:#d8d5cb;max-width:36em}
-.goals .aside{margin-top:22px;color:#b5b2a8;max-width:26em}
-/* the Assistant: yellow is the person, blue is Edizzo, as in the app */
-.ask{background:var(--blue);padding:104px 0}
-.ask .cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px 72px;align-items:start}
-.ask p{margin-top:22px;max-width:29em;font-size:20px}.ask p+p{margin-top:14px}.ask p.small{font-size:16px;margin-top:26px}
-.ask dl{display:grid;gap:30px}
-.ask dt{width:fit-content;max-width:100%;background:var(--yellow);font-weight:600;font-size:20px;line-height:1.35;padding:13px 20px;border-radius:16px 16px 16px 4px}
-.ask dd{margin:10px 0 0 20px;font-size:18px;max-width:30em}
-
-.kit{background:var(--paper);padding:104px 0}
-.kit .intro{font-size:21px;max-width:33em;margin-top:22px}
-.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 22px;margin:48px 0 0;padding:0;list-style:none}
-.cards img{display:block;width:100%;height:auto;border-radius:6px;background:var(--bench)}
-.cards span{display:block;margin-top:8px;font-weight:600;font-size:16px}
-.parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 64px;margin-top:80px}
-.parts dt{font-weight:700;font-size:25px;letter-spacing:-.02em}
-.parts dd{margin:4px 0 0;max-width:32em}
-.capt{margin:80px 0 0}
-.capt img{display:block;width:100%;height:auto;border-radius:14px}
-.capt figcaption{margin-top:12px;font-size:16px}
-.home{background:var(--bench);color:var(--paper);padding:104px 0}
-.home p{font-size:21px;max-width:33em;margin-top:26px}
-.home p+p{margin-top:16px}
-/* get */
-.last{background:var(--yellow);padding:104px 0 72px}
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 64px;margin:44px 0 60px}
-.pair p,.pair ul{margin-top:12px;max-width:31em}
-.pair ul{padding-left:1.1em}
-.pair .btn{margin-top:20px}
-footer{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:16px;font-weight:600}
-/* the plan: Edit for me, to try */
-.plan{background:var(--bench);color:var(--paper);border-radius:14px;padding:30px 34px 26px;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:26px 48px}
-.plan .hint{grid-column:1/-1;color:#b5b2a8;font-size:16px}
-.said{font-size:clamp(21px,2.1vw,27px);line-height:1.6;letter-spacing:-.01em}
-.said s,.said span{transition:color .2s}
-.said s{color:#8b8980;text-decoration-color:var(--yellow);text-decoration-thickness:.12em}
-.said .back{text-decoration:none;color:inherit;box-shadow:inset 0 -.12em var(--blue)}
-.brief{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;font-size:16px;padding-bottom:18px;border-bottom:1px solid var(--line)}
-.brief dt{color:#b5b2a8}.brief dd{margin:0}
-.cuts{list-style:none;padding:0;margin-top:8px}
-.cuts label{display:grid;grid-template-columns:22px minmax(0,1fr);gap:14px;padding:11px 0;cursor:pointer;line-height:1.35}
-.cuts input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--yellow);cursor:pointer}
-.cuts small{display:block;color:#b5b2a8;font-size:15px;margin-top:3px}
-.kept{border-top:1px solid var(--line);padding-top:14px;margin-top:6px;font-size:16px;color:var(--blue)}
-.strip{grid-column:1/-1;display:flex;height:52px;background:var(--well);border-radius:6px;overflow:hidden}
-.clip{background:#7fa8c9;border-right:2px solid var(--bench);min-width:0;transition:flex-grow .28s ease,border-width .28s ease}
-.clip.cut{background:var(--blue)}.clip.out{flex-grow:0!important;border-right-width:0}
-.time{grid-column:1/-1;display:flex;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;font-size:16px;color:#b5b2a8;font-variant-numeric:tabular-nums;margin-top:-10px}
-.time strong{color:var(--paper)}
-.under{margin-top:18px;font-size:16px}
-/* recording */
-.rec{background:#fbe3c0;padding:104px 0}
-.rec .intro,.show .intro{font-size:21px;max-width:33em;margin-top:22px}
-.film{position:relative;margin:48px 0 0}
-.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:var(--bench)}
-.film figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:center;margin-top:12px;font-size:16px}
-.film button{font:inherit;font-weight:700;color:inherit;background:none;border:2px solid currentColor;border-radius:6px;padding:5px 14px;cursor:pointer}
-.ways{display:grid;grid-template-columns:repeat(3,minmax(0,16fr)) minmax(0,5.07fr);gap:14px;list-style:none;padding:0;margin-top:26px}
-.ways img{display:block;width:100%;height:auto;border-radius:8px}
-.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:14px 48px;margin-top:80px}
-.two h3{font-size:27px}
-.rec .parts{margin-top:72px}
-.note{margin-top:64px;padding-top:22px;border-top:2px solid var(--ink);max-width:44em}
-.show{background:var(--paper);padding:104px 0}
-.need{background:var(--paper);padding:0 0 104px}
-.need h2{font-size:clamp(30px,3.6vw,42px)}
-.need .pair{margin:32px 0 0}
-@media(max-width:800px){.lead,.goals .cols,.ask .cols,.pair,.parts,.plan,.two,.steps li{grid-template-columns:minmax(0,1fr)}.rec,.show,.steps,.ask,.goals,.kit,.home,.last{padding-block:72px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.parts,.capt{margin-top:56px}.plan{padding:22px 20px}.need{padding-bottom:72px}.two,.rec .parts{margin-top:56px}.top nav{gap:18px}.steps li{padding-left:66px}}
-@media(max-width:560px){.ways{grid-template-columns:repeat(2,minmax(0,1fr))}.ways li:last-child img{aspect-ratio:16/9;object-fit:contain;background:#f3d3a6}.top nav a[href="#record"]{display:none}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
-</head>
-<body>
+---
+layout: site
+tone: "y"
+title: "Edizzo: you teach, Edizzo edits"
+description: "The video editor for people who teach on YouTube and make tutorials. Record your screen and yourself, get an edit you approve first, and publish. For Mac and Windows."
+---
 <div class="hero"><div class="wrap">
-  <header class="top">
-    <a class="brand" href="#top" id="top"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824"><rect x="100" y="100" width="824" height="824" rx="185" fill="#222220"/><g transform="translate(260 228)"><path fill="#ff5a4f" d="M0 22Q0 0 22 0H122Q144 0 144 22V60Q144 72 135 80L94 116V546Q94 568 72 568T50 546V116L9 80Q0 72 0 60Z"/>
-<rect fill="#ffc72e" x="136" y="96" width="368" height="124" rx="22"/>
-<rect fill="#9ad7ea" x="136" y="250" width="230" height="124" rx="22"/>
-<rect fill="#f4f2ec" x="136" y="404" width="368" height="124" rx="22"/></g></svg><svg class="word" viewBox="230 0 606 175" role="img" aria-label="edizzo"><g transform="translate(242 57.5)" stroke="#211A02" fill="#211A02">
-<g fill="none" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
-<path d="M12 50H88A38 38 0 1 0 76.9 76.9"/>
-<circle cx="168" cy="50" r="38"/><path d="M206-35V88"/>
-<path d="M248 12V88"/>
-<path d="M290 12H356L290 88H356"/>
-<path d="M398 12H464L398 88H464"/>
-<circle cx="544" cy="50" r="38"/>
-</g>
-<circle cx="248" cy="-22" r="15"/>
-</g>
-</svg></a>
-    <nav aria-label="Page"><a href="#record">Recording</a><a href="GUIDE.html">Guide</a><a href="#download">Download</a></nav>
-  </header>
-  <main>
-  <h1>You do the talking.<br>Edizzo does the editing.</h1>
-  <div class="lead">
-    <p>For people who teach, explain and talk to a camera. Tell Edizzo who your video is for. It plans the edit, shows you every word it would cut, and makes it when you agree.</p>
-    <div class="get"><div class="btns"><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.4.0/Edizzo-0.4.0-Setup.exe">Download for Windows</a><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.4.0/Edizzo-0.4.0-arm64.dmg">Download for Mac</a></div><span class="small">Free early test version. No account, no watermark. Windows 288 MB, Mac 454 MB. Your computer will warn you the first time: <a href="GUIDE.html#install">how to open it</a>.</span></div>
+  <div class="say">
+    <h1>You teach.<br>Edizzo edits.</h1>
+    <div><p class="big">The video editor for people who teach on YouTube and make tutorials. Record your lesson, or bring one you have. Edizzo plans the edit, shows you every cut, and makes it when you agree.</p>
+    {% include get.html %}
+    <p class="fine">Free while it's early. No account and no watermark. The plan is written by Claude, with your own Claude plan or key. <a href="download.html">What you need, and how to open it the first time</a></p></div>
   </div>
-  <section class="plan dark" aria-label="Try a plan">
-    <p class="hint">Try it: this is a plan from Edit for me. Untick anything you want to keep.</p>
-    <p class="said" id="said"></p>
-    <div>
-      <dl class="brief"><dt>Who it's for</dt><dd>People about to film their first video</dd><dt>What they get</dt><dd>The nerve to start with what they have</dd></dl>
-      <ul class="cuts" id="cuts"></ul>
-      <p class="kept">Kept: "Your phone is fine." It's short, but it answers the worry in the sentence before.</p>
-    </div>
-    <div class="strip" id="strip" aria-hidden="true"></div>
-    <div class="time"><span aria-live="polite" id="len"></span><span>A sample to play with, not the app itself.</span></div>
-  </section>
-  <p class="under">Edit for me works with your own Claude plan or key. <a href="#claude">Everything you can do without it</a></p>
+  <div class="stage"><img src="img/a-raw.webp" width="1600" height="900" alt="A teacher in her classroom, as the camera recorded her"><img class="done" src="img/a-list.webp" width="1600" height="900" alt="The same moment in the finished video: a list of three habits beside her, and captions">
+    <input type="range" min="0" max="100" step="0.5" value="62" aria-label="Compare the recording with the finished video">
+    <span class="tag l">What people watch</span><span class="tag r">What the camera saw</span><i class="head"></i></div>
+  <p class="tags" aria-hidden="true"><span>What people watch</span><span>What the camera saw</span></p>
+  <div class="track dark" aria-label="The recording was 1 minute 15 long, the finished video is 59 seconds"><span>Recorded, 1:15</span><div class="bar"><i class=x style="flex:0.4"></i><i style="flex:1.4"></i><i class=x style="flex:0.4"></i><i style="flex:6.1"></i><i class=x style="flex:8.8"></i><i style="flex:5.1"></i><i class=x style="flex:0.9"></i><i style="flex:7.2"></i><i class=x style="flex:1.4"></i><i style="flex:1.3"></i><i class=x style="flex:0.8"></i><i style="flex:2.4"></i><i class=x style="flex:0.3"></i><i style="flex:5.1"></i><i class=x style="flex:0.5"></i><i style="flex:1.3"></i><i class=x style="flex:0.2"></i><i style="flex:3.5"></i><i class=x style="flex:1.3"></i><i style="flex:3.5"></i><i class=x style="flex:0.3"></i><i style="flex:7.9"></i><i class=x style="flex:1.0"></i><i style="flex:0.4"></i><i class=x style="flex:0.5"></i><i style="flex:3.6"></i><i class=x style="flex:0.4"></i><i style="flex:1.6"></i><i class=x style="flex:0.4"></i><i style="flex:2.1"></i><i class=x style="flex:0.8"></i><i style="flex:3.1"></i><i class=x style="flex:1.3"></i></div>
+  <span>Finished, 0:59</span><div class="bar out" style="width:77.7%"><i style="flex:1.4"></i><i style="flex:6.1"></i><i class=g style="flex:3.0"></i><i style="flex:5.1"></i><i style="flex:7.2"></i><i style="flex:1.3"></i><i style="flex:2.4"></i><i style="flex:5.1"></i><i style="flex:1.3"></i><i style="flex:3.5"></i><i style="flex:3.5"></i><i style="flex:7.9"></i><i style="flex:0.4"></i><i style="flex:3.6"></i><i style="flex:1.6"></i><i style="flex:2.1"></i><i style="flex:3.1"></i></div></div>
 </div></div>
 
-<section class="steps"><div class="wrap">
-  <h2>It cuts the waiting, not your meaning</h2>
-  <ol>
-    <li><h3>It starts with who is watching</h3><p>A lesson for beginners and a talk for colleagues shouldn't be cut the same way. Edizzo writes down who the video is for and what they should take from it. You put it right before anything is touched.</p></li>
-    <li><h3>You read every cut first</h3><p>You see the exact words that would go, so you never have to hunt for what went missing. Changed your mind later? Bring back a single cut and leave the rest.</p></li>
-    <li><h3>It checks that the rest still makes sense</h3><p>A second reader sees only what would be left, the way a new viewer would, and points out where it stops making sense.</p></li>
-    <li><h3>What you did by hand is safe</h3><p>The Assistant asks before it changes something you made yourself, and shows you what would be different.</p></li>
-  </ol>
+<section class="dark"><div class="wrap">
+  <div class="lede"><h2>Everything between record and upload</h2><p class="big">Recorder, teleprompter, editor, captions, graphics and Shorts in one app. Your lesson never has to move from one program to the next.</p></div>
+  <div class="zoomed"><img class="shot" src="img/app-editor.webp" width="2400" height="1500" alt="Edizzo with a lesson open: the words on the left with cuts in grey, the video with a list beside the teacher, suggestions on the right and the timeline below"></div>
 </div></section>
 
-<section class="rec" id="record"><div class="wrap">
-  <h2>Press stop, and it already looks finished</h2>
-  <p class="intro">Your screen sits on a clean background. The picture moves in where you click, so nobody has to squint. You're there beside it, and you haven't edited anything yet.</p>
-  <figure class="film"><video src="recording.mp4" poster="recording.webp" width="1280" height="720" muted loop playsinline preload="none" aria-label="A made-up lesson: the teacher fills the picture, then the screen, which moves in on each click, then both side by side"></video><figcaption><span>A made-up lesson, drawn by Edizzo.</span><button type="button" hidden>Play</button></figcaption></figure>
-  <div class="two"><h3>Decide how it looks afterwards</h3><p>Your screen, your camera and your sound are kept apart. If your face covers a button, move it for that moment only. If you talk for a while, fill the picture with yourself. Here is the same second, four ways.</p></div>
-  <ul class="ways">
-    <li><img src="layout-usual.webp" alt="The screen, with the teacher small in the corner" width="640" height="360" loading="lazy"></li>
-    <li><img src="layout-side.webp" alt="The screen and the teacher side by side" width="640" height="360" loading="lazy"></li>
-    <li><img src="layout-inset.webp" alt="The teacher fills the picture, with the screen small in front" width="640" height="360" loading="lazy"></li>
-    <li><img src="layout-tall.webp" alt="Upright for a phone: the screen above, the teacher below" width="360" height="640" loading="lazy"></li>
-  </ul>
-  <dl class="parts">
-    <div><dt>Go off script, and it waits for you</dt><dd>The teleprompter sits just under your camera and follows your voice. Tell a story it has never seen, and your place is still there when you come back. Viewers never see it.</dd></div>
-    <div><dt>Keep a private thing private</dt><dd>An email address on screen doesn't mean recording again. Cover it, and let the cover follow it as it moves. This works on any video, not only recordings.</dd></div>
-    <div><dt>Don't lose a take</dt><dd>What you say is saved as you go. If something shuts the recorder down, you lose seconds, not the lesson.</dd></div>
-    <div><dt>One lesson, no second take for the camera</dt><dd>Switch between your screen and yourself with a key while you talk, and change your mind about it later.</dd></div>
-  </dl>
-  <p class="note">Recording needs a Mac for now, and the teleprompter follows your voice from macOS 26. On Windows, bring in a video you recorded any way you like. A recording made with Edizzo on a Mac opens there too, with everything still movable.</p>
-</div></section>
-
-<section class="show"><div class="wrap">
-  <h2>Help people remember what you said</h2>
-  <p class="intro">Name three things, and the list appears as you say them. Give a number, and it fills the screen for a moment. You talk as you always do, and Edizzo draws it in time with your voice.</p>
-  <figure class="film"><video src="graphics.mp4" poster="graphics.webp" width="1280" height="720" muted loop playsinline preload="none" aria-label="A made-up speaker, with a big number, a chart, steps and a checklist that come in as they talk"></video><figcaption><span>A made-up speaker. The graphics are Edizzo's own.</span><button type="button" hidden>Play</button></figcaption></figure>
-  <dl class="parts">
-    <div><dt>Say it with a picture</dt><dd>Charts, steps, comparisons, timelines and more, with 12,000 icons that work offline.</dd></div>
-    <div><dt>No invented numbers</dt><dd>The Assistant can't put a number on screen that didn't come from you.</dd></div>
-  </dl>
-</div></section>
-
-<section class="goals dark"><div class="wrap cols">
-  <div><h2>Get more from one recording</h2><p class="aside">You did the hard part when you sat down and talked.</p></div>
-  <dl>
-    <div><dt>Have posts for the rest of the week</dt><dd>Edizzo looks for the strongest moments in a long video, turns them upright and adds captions.</dd></div>
-    <div><dt>Give people a reason to stay</dt><dd>Open with the best sentence you said. Edizzo can suggest a few, and you choose.</dd></div>
-    <div><dt>Send them to your next video</dt><dd>The ending leaves room for YouTube's next video and Subscribe button, in the right place and for the right time.</dd></div>
-    <div><dt>Be recognised before you speak</dt><dd>Save your logo, colours and fonts once. Every title and ending after that is yours.</dd></div>
-  </dl>
-</div></section>
-
-<section class="ask"><div class="wrap cols">
-  <div><h2>Say it, and it's done</h2>
-    <p>You don't have to know where a button is. Tell the Assistant what you want in your own words, and it does the work with the same tools you have.</p>
-    <p>It shows you each step, and you can undo what it did.</p></div>
-  <dl>
-    <div><dt>Cut the slow start</dt><dd>Your video opens where you get to the point.</dd></div>
-    <div><dt>The captions say Edizo, it should be Edizzo</dt><dd>Put right everywhere it's written, not one caption at a time.</dd></div>
-    <div><dt>Put calm music under it</dt><dd>A track is in place, and it gets quieter whenever someone speaks.</dd></div>
-    <div><dt>Make three Shorts and export the video</dt><dd>It starts on both while you carry on.</dd></div>
-  </dl>
-</div></section>
-
-<section class="kit" id="templates"><div class="wrap">
-  <h2>Look polished without being a designer</h2>
-  <p class="intro">Pick a template, drop your clips in and type a few words. The titles, captions, cuts and music are done, and all of it stays yours to change. Save your own, and next week's video is half made.</p>
-  <ul class="cards">
-    <li><img src="t-workshop.webp" alt="" width="472" height="320" loading="lazy"><span>Workshop</span></li>
-    <li><img src="t-straight-talk.webp" alt="" width="472" height="320" loading="lazy"><span>Straight talk</span></li>
-    <li><img src="t-countdown.webp" alt="" width="472" height="320" loading="lazy"><span>Countdown</span></li>
-    <li><img src="t-before-after.webp" alt="" width="472" height="320" loading="lazy"><span>Before and after</span></li>
-    <li><img src="t-day-in-my-life.webp" alt="" width="472" height="320" loading="lazy"><span>A day in my life</span></li>
-    <li><img src="t-shop-window.webp" alt="" width="472" height="320" loading="lazy"><span>Shop window</span></li>
-    <li><img src="t-postcards.webp" alt="" width="472" height="320" loading="lazy"><span>Postcards</span></li>
-    <li><img src="t-kitchen-card.webp" alt="" width="472" height="320" loading="lazy"><span>Kitchen card</span></li>
-  </ul>
-  <figure class="capt"><img src="captions.webp" alt="Edizzo's caption styles: many looks for the same words" width="1808" height="721" loading="lazy"><figcaption>Get your point across with the sound off. There are 66 caption styles, and Edizzo picks out the word that matters.</figcaption></figure>
-  <dl class="parts">
-    <div><dt>Sound clearer than the room you were in</dt><dd>Take out background noise, bring your voice forward and even out the loudness.</dd></div>
-    <div><dt>No hunting for music</dt><dd>22 songs and 84 sound effects, made for Edizzo, are already inside.</dd></div>
-    <div><dt>Find the missing shot without leaving</dt><dd>Search free photos and clips, use Edizzo's own online set, and keep your favourites for every video.</dd></div>
-    <div><dt>Nothing to relearn</dt><dd>There's a complete timeline underneath. Coming from CapCut or Premiere Pro? Keep the shortcuts your hands already know.</dd></div>
-  </dl>
-</div></section>
-
-<section class="need" id="claude"><div class="wrap">
-  <h2>Do I need Claude?</h2>
-  <div class="pair">
-    <div><h3>Not to make a good video</h3><p>Recording, transcripts, cutting by deleting words, suggested cuts, captions, graphics, templates, Shorts and export all work without it.</p></div>
-    <div><h3>For Edit for me and the Assistant, yes</h3><p>If you have a Claude plan, Edizzo can use the Claude Code you're signed in to, and what you ask counts towards that plan. Or paste your own key. <a href="GUIDE.html#using-claude-optional">How to turn it on</a></p></div>
+<section id="edit"><div class="wrap">
+  <div class="lede"><h2>It asks before it&nbsp;cuts</h2><p class="big">Say who the video is for. Edit for me writes a plan with a reason for every step, and shows the exact words it would take out. You keep what you like. Only then does it edit.</p></div>
+  <div class="plan">
+    <div class="talk"><p>Hi, I'm Ama, <s id="k1">and I um,</s> I help new teachers get started. Today I want to share three habits that make a lesson stick. <s id="k2">So the first one is, the first habit is about um. Sorry, let me say that again.</s> The first habit, ask a question before you explain. When students have made a guess, <s id="k3">they um,</s> they want to know if they were right.</p></div>
+    <div class="cuts"><h3>Try it: keep what you like</h3>
+      <label><input type="checkbox" value="k1" checked>and I um,<span>The advice sounds surer, and nothing she means is lost</span></label>
+      <label><input type="checkbox" value="k2" checked>So the first one is…<span>She says it again right after, clearly and complete</span></label>
+      <label><input type="checkbox" value="k3" checked>they um,<span>The words around it are said twice</span></label>
+      <p class="sum" aria-live="polite"></p></div>
+  </div>
+  <p class="fine" style="margin-top:14px">Part of the plan Edizzo wrote for this made-up lesson, shortened.</p>
+  <div class="split flip" style="margin-top:clamp(64px,8vw,112px)">
+    <figure class="film"><video data-phone="660 600" poster="img/c1-words.webp" width="1600" height="1000" muted loop playsinline preload="none"><source src="img/c1-words-phone.mp4" media="(max-width:640px)"><source src="img/c1-words.mp4"></video><button type="button">Play</button></figure>
+    <div><h2>Or cut it like a document</h2><p class="big">Select the words you wish you hadn't said and press delete. The video closes up behind them. Click grey words to bring them back.</p><a class="more" href="edit.html">Read a whole plan</a></div>
   </div>
 </div></section>
 
-<section class="home dark"><div class="wrap">
-  <h2>Your videos stay on your computer</h2>
-  <p>There's nothing to upload and no account to make. Once Edizzo has downloaded its speech model, you can edit on a plane.</p>
-  <p>Edizzo only reads your files. It never changes or moves them, so you can try anything.</p>
-  <p>If you turn on Claude, the words that were said and small still pictures are sent to it to answer you, never your video files. It's off until you choose it.</p>
+<section class="peach" id="record"><div class="wrap">
+  <div class="lede"><h2>Press stop, and it already looks finished</h2><p class="big">Edizzo records your screen, your camera and your voice, then adds the clean background, the smooth pointer and a zoom wherever you clicked.</p></div>
+  <div class="looks"><div class="view"><img class="on" src="img/b-side.webp" width="1600" height="900" alt="Screen and camera side by side"><img src="img/b-usual.webp" width="1600" height="900" alt="The screen, with the camera in a corner" loading="lazy"><img src="img/b-inset.webp" width="1600" height="900" alt="The camera fills the picture, with the screen in a corner" loading="lazy"><img src="img/b-wide.webp" width="1600" height="900" alt="The screen nearly fills the picture, with a small camera" loading="lazy"></div>
+    <div class="pick"><button type="button" aria-pressed="true">Side by side<span>Talk about what you show</span></button><button type="button" aria-pressed="false">Screen first<span>They follow along</span></button><button type="button" aria-pressed="false">You first<span>Say hello, or sum up</span></button><button type="button" aria-pressed="false">Wide screen<span>For the small details</span></button></div></div>
+  <div class="cols"><div><h3>Change your mind later</h3><p>Your screen, camera and sound stay separate. Pick another layout for a moment, or for the whole lesson, after you've recorded.</p></div><div><h3>Read without looking like it</h3><p>Your script sits just under the camera, follows your voice, and never shows in the recording.</p></div><div><h3>Hide what's private</h3><p>Cover a name, an amount or a password, and let the cover follow it as it moves.</p></div></div>
+  <a class="more" href="record.html">See how recording works</a>
 </div></section>
 
-<section class="last" id="download"><div class="wrap">
-  <h2>Start with one short video</h2>
-  <div class="pair">
-    <div><h3>Windows 10 or 11, 64-bit</h3><p>If Windows says "Windows protected your PC", click <strong>More info</strong>, then <strong>Run anyway</strong>. It says this because this early version isn't signed yet.</p><p>You can't record with Edizzo on Windows yet, and what is new in 0.4.0 hasn't been tried on a Windows PC. If it gives you trouble, <a href="https://github.com/ehoneahobed/edizzo-downloads/releases">go back to 0.3.0</a> and tell us.</p><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.4.0/Edizzo-0.4.0-Setup.exe">Download for Windows</a></div>
-    <div><h3>Mac with Apple silicon</h3><p>For M1 and newer, on macOS 13 or later. Intel Macs aren't supported.</p><p>This early test version isn't signed with an Apple Developer ID or checked by Apple. macOS will block it or warn you, and may say Edizzo "is damaged". <a href="GUIDE.html#install">The guide shows how to open it</a>.</p><a class="btn" href="https://github.com/ehoneahobed/edizzo-downloads/releases/download/v0.4.0/Edizzo-0.4.0-arm64.dmg">Download for Mac</a></div>
-    <div><h3>Before you start</h3><p>You need about 4 GB of free space, more for long recordings, and the internet for your first project, to download the 1.6 GB speech model once.</p></div>
-    <div><h3>It's early</h3><p>Transcripts and captions work in English only for now, and some things will break. Press <strong>Feedback</strong> in the app and say what happened: it decides what gets fixed next.</p></div>
-    <div><h3>Already have Edizzo?</h3><p>Open <strong>Settings</strong>, then <strong>Updates</strong>, to get the newest version. If you have 0.1.0, download it here and install it over the old one. Your projects stay as they are.</p></div>
-  </div>
-  <footer><a href="GUIDE.html">Guide to your first video</a><a href="https://github.com/ehoneahobed/edizzo-downloads/releases">All versions</a></footer>
+<section><div class="wrap">
+  <div class="lede"><h2>Make your lesson stick</h2><p class="big">Pick a few words and they become a list, a number or a chart that comes in as you say it. Then turn the best minute into a Short.</p></div>
+  <div class="pair"><figure class="film"><video data-phone="760 430" poster="img/c3-captions.webp" width="1600" height="1000" muted loop playsinline preload="none"><source src="img/c3-captions-phone.mp4" media="(max-width:640px)"><source src="img/c3-captions.mp4"></video><button type="button">Play</button></figure><img class="tall" src="img/a-short.webp" width="900" height="1600" alt="A vertical Short of the lesson, with captions and the words Habit 2, Let them try" loading="lazy"></div>
+  <div class="cols"><div><h3>Captions people can follow</h3><p>66 styles, with each word lit as you say it. Click a word to make it stand out.</p></div><div><h3>Always recognisably you</h3><p>Save your logo, colours and fonts once. Every title, graphic and ending uses them.</p></div><div><h3>Shorts from one long lesson</h3><p>Edizzo finds the strongest moments, turns them upright and captions them. You choose which to keep.</p></div></div>
+  <a class="more" href="polish.html">See captions, graphics and Shorts</a>
 </div></section>
-</main>
-<script>
-// the plan: [words, seconds, why it would go]
-const SAID=[["So, um, hi.",1.6,"A slow start"],["The first thing I learned is,",1.7,"You start this sentence again"],["The first thing I learned is that you don't need a big camera.",3.6],["Your phone is fine.",1.2],["Where was I? Right.",2.1,"You lost your place"],["What you need is a good story, because that's what people remember.",3.9]];
-const $=id=>document.getElementById(id),said=$("said"),cuts=$("cuts"),strip=$("strip"),rest=document.createElement("div"),all=SAID.reduce((n,x)=>n+x[1],0);let gone=0;
-function show(){$("len").innerHTML="<strong>"+(all-gone).toFixed(1)+" seconds</strong>, "+(gone?gone.toFixed(1)+" cut":"nothing cut");rest.style.flex=gone+" 1 0"}
-SAID.forEach(([words,s,why])=>{const w=document.createElement(why?"s":"span"),c=document.createElement("div");w.textContent=words;said.append(w," ");c.className="clip"+(why?" cut out":"");c.style.flex=s+" 1 0";strip.append(c);if(!why)return;gone+=s;
-const li=document.createElement("li"),label=document.createElement("label"),box=document.createElement("input"),text=document.createElement("span"),small=document.createElement("small");box.type="checkbox";box.checked=true;text.textContent="Cut \u201c"+words+"\u201d";small.textContent=why;text.append(small);label.append(box,text);li.append(label);cuts.append(li);
-box.onchange=()=>{w.classList.toggle("back",!box.checked);c.classList.toggle("out",box.checked);gone+=box.checked?s:-s;show()}});strip.append(rest);show();
-// the films play while they are on screen, unless the person stopped them or prefers no motion
-const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
-document.querySelectorAll(".film").forEach(f=>{const v=f.querySelector("video"),b=f.querySelector("button");let stopped=still;b.hidden=false;v.onplay=()=>b.textContent="Pause";v.onpause=()=>b.textContent="Play";b.onclick=()=>{stopped=!v.paused;v.paused?v.play():v.pause()};
-new IntersectionObserver(([e])=>{if(!e.isIntersecting)v.pause();else if(!stopped)v.play().catch(()=>{})},{threshold:.35}).observe(f)});
-</script>
-</body></html>
+
+<section class="blue"><div class="wrap split"><h2>Your lessons stay on your computer</h2><div><p class="big" style="margin:0">Nothing is uploaded to edit. Your videos, transcripts and projects stay with you, and Edizzo works offline once it is set up.</p><p style="margin-top:18px">If you turn on Claude for Edit for me and the Assistant, it gets the words that were said and a few small still pictures. It never gets your video or your sound. <a href="GUIDE.html#privacy">Read what is sent, and when</a>.</p></div></div></section>
+
+<section><div class="wrap faq"><h2>Good to know</h2><div>
+  <details><summary>What does it cost?</summary><p>Nothing while Edizzo is early. There is no account and no watermark. Edit for me and the Assistant use Claude, so for those you need your own Claude plan or key.</p></details>
+  <details><summary>What can I do without Claude?</summary><p>Record, cut by the words, clean up ums and pauses, and add captions, graphics, music and your brand. Finding Shorts works without it too.</p></details>
+  <details><summary>Which computers does it run on?</summary><p>Macs with Apple silicon (M1 or newer) on macOS 13 or later, and 64-bit PCs with Windows 10 or 11.</p></details>
+  <details><summary>Which languages?</summary><p>Transcripts, captions and cutting by the words work in English for now. Videos in other languages can still be edited by hand.</p></details>
+  <details><summary>How finished is it?</summary><p>It's an early version, and some things will break. Recording on Windows is new. Your computer will also warn you the first time you open it, because Edizzo isn't signed by Apple or Microsoft yet. Press Feedback in the app when something goes wrong: it decides what gets fixed next.</p></details>
+</div></div></section>
+
+<section class="yellow end" id="download"><div class="wrap"><h2>Start with one short lesson</h2><div><p class="big">Bring a video you were putting off, and see what comes back.</p>{% include get.html %}<p class="fine"><a href="download.html">What you need, and how to open it the first time</a></p></div></div></section>
