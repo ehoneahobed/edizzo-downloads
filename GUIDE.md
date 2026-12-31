@@ -1,4 +1,4 @@
-# Trying Edizzo: a guide for pilot testers
+# Edizzo: a guide
 
 Thank you for trying Edizzo. You talk, and it does the slow part: it plans the edit, finds the
 ums, the pauses and the best moments, and shows you what it would do before it does it. You can
@@ -168,8 +168,8 @@ change its colours and shape. Any of them can have one of 12,000 icons.
 Select a clip and choose **Hide something here**. Drag the box over what people shouldn't see.
 **Follow it** makes the box go along with something that moves, and tells you if it loses it.
 
-For passwords, addresses and anything else that must stay secret, choose **One colour**. Blur and
-squares are for tidiness, because what is under them can sometimes be guessed. Check the exported
+For passwords, addresses and anything else that must stay secret, choose **Solid**. **Blur** and
+**Pixels** are for tidiness, because what is under them can sometimes be guessed. Check the exported
 video before you share it. Your original file still shows what is hidden.
 
 ## Short clips from a long video
@@ -266,7 +266,8 @@ the old one.
 
 - Your videos, photos, sounds, transcripts and projects stay on your computer.
 - If you turn on Claude, the words that were said and small still frames are sent to
-  Anthropic to answer your requests. File paths and people's names are not sent.
+  Anthropic to answer your requests. File paths, and the names you give
+  to speakers, are not sent; a name that somebody says is part of the words.
 - If you search for free pictures or music, your search words go to Pixabay or Coverr. Edizzo's online set
   is downloaded from GitHub, and only what you use.
 - Once a day Edizzo checks whether a new version is out. That only reads a small
