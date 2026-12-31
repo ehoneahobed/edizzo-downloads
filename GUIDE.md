@@ -275,6 +275,8 @@ the old one.
   languages can still be edited by hand.
 - On a Mac, Apple silicon only.
 - Recording is on the Mac only.
+- What is new in 0.4.0 hasn't been tried on a Windows PC yet. If it gives you trouble, install 0.3.0 from
+  [all versions](https://github.com/ehoneahobed/edizzo-downloads/releases) and tell us what happened.
 - Edit for me is newest and has been tried most on screen lessons. Watch what it made before you publish.
 - The app isn't signed by Apple or Microsoft yet, so your computer warns you the first time.
 - There is no sample project yet: bring a few of your own videos (a talk, an interview, a
