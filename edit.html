@@ -19,8 +19,6 @@ description: "Say who your video is for. Edizzo writes a plan with a reason for 
 .ed-len{display:grid;gap:10px;margin-top:28px}
 .ed-len div{background:var(--ink);color:#fff;border-radius:6px;padding:9px 14px;font-weight:500;white-space:nowrap}
 .ed-len div+div{background:var(--yellow);color:var(--ink);width:81.6%}
-.ed-list{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
-.ed-list li:nth-child(even){margin-left:clamp(0px,5vw,72px)}
 @media(max-width:900px){.ed-hero .say,.ed-said{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.ed-why{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -47,12 +45,13 @@ description: "Say who your video is for. Edizzo writes a plan with a reason for 
 <section class="peach"><div class="wrap">
   <div class="lede"><h2>Your hands on it, any time</h2><p class="big">Read your video instead of scrubbing through it. Select a sentence, press delete, and the picture and sound go with it.</p></div>
   <figure class="film"><video data-phone="660 600" poster="img/c1-words.webp" width="1600" height="1000" muted loop playsinline preload="none" aria-label="A false start is selected in the transcript and deleted, and the timeline closes up"><source src="img/c1-words-phone.mp4" media="(max-width:640px)"><source src="img/c1-words.mp4"></video><button type="button">Play</button></figure>
-  <div class="cols"><div><h3>Cut too much?</h3><p>The words you cut stay in the transcript, in grey. Click them and bring back just that one.</p></div><div><h3>Clean up in one go</h3><p>Edizzo finds the ums and the long pauses. Tick the ones you agree with.</p></div><div><h3>A real timeline underneath</h3><p>Drag, split, layer and adjust when you want to do it yourself. Nothing is locked away.</p></div></div>
+  <div class="cols"><div><h3>Cut too much?</h3><p>The words you cut stay in the transcript, in grey. Click them and bring back just that one.</p></div><div><h3>Clean up in one go</h3><p>Type "cut the ums" and Edizzo finds them all. That works without Claude too.</p></div><div><h3>A real timeline underneath</h3><p>Drag, split, layer and adjust when you want to do it yourself. Nothing is locked away.</p></div></div>
 </div></section>
 
-<section class="blue"><div class="wrap split">
-  <div><h2>Or just ask</h2><p class="big">The Assistant can do nearly everything you can. It shows each step, and you can undo what it did. Before it changes something you made by hand, it asks.</p></div>
-  <ul class="ed-list"><li class="ed-ask">add calm music</li><li class="ed-ask">the captions say Edizo, it should be Edizzo</li><li class="ed-ask">make three Shorts</li><li class="ed-ask">export it</li></ul>
+<section class="blue" id="ask"><div class="wrap"><div class="split">
+  <div><h2>Or just ask</h2><p class="big">Recordings, cuts, sound, captions, graphics, Shorts, your brand: the Assistant works with the same tools you do. Ask, look, and say what you think.</p></div>
+  <ul class="asks"><li>make my background navy and my camera bigger</li><li>add calm music, quieter when I talk</li><li>undo that, but keep the blur</li><li>export it</li></ul></div>
+  <div class="cols"><div><h3>See what it did</h3><p>Click a step to go to that moment. Hold a button to compare it with before.</p></div><div><h3>Take it back at once</h3><p>Everything it did in one answer goes back with one Undo.</p></div><div><h3>Some things stay yours</h3><p>It asks before it changes what you made by hand. Starting a recording, choosing files, making something public, passwords and deleting for good are only ever your click.</p></div></div>
 </div></section>
 
 <section><div class="wrap split"><h2>You decide how much AI</h2><div><p class="big" style="margin:0">Edit for me and the Assistant use Claude, through your own Claude plan or key. They get the words that were said and a few small still pictures, never your video or your sound.</p><p style="margin-top:18px">Cutting by the words, cleaning up ums and pauses, captions and Shorts all work without it. <a href="GUIDE.html#using-claude-optional">How to turn Claude on</a></p></div></div></section>

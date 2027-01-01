@@ -75,6 +75,10 @@ figure figcaption{margin-top:14px;font-size:16px;color:var(--soft)}.dark figcapt
 .film{position:relative}
 .film video{width:100%;border-radius:var(--r);background:var(--bench)}
 .film button{position:absolute;right:14px;bottom:14px;font:500 15px/1 "Funnel Sans",sans-serif;color:#fff;background:rgba(27,27,25,.88);border:0;border-radius:7px;padding:10px 14px;cursor:pointer}
+/* things people ask for */
+.asks{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.asks li{background:var(--yellow);color:var(--ink);border-radius:18px 18px 18px 4px;padding:16px 22px;width:fit-content;max-width:100%;font-weight:500;font-size:clamp(18px,1.6vw,21px);line-height:1.4}
+.asks li:nth-child(even){margin-left:clamp(0px,5vw,72px)}
 /* the plan */
 .plan{background:var(--bench);color:#fff;border-radius:var(--r);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);overflow:hidden}
 .plan>div{padding:clamp(22px,3vw,44px)}

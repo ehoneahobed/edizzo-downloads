@@ -49,19 +49,17 @@ description: "Get Edizzo for your Mac or Windows PC, see what it needs, and get 
 .room-key h3::before{content:"";display:inline-block;width:18px;height:18px;border-radius:4px;margin-right:10px;background:var(--c);vertical-align:-1px}
 .room-key p{margin-top:6px;color:#4a4020}
 .c-app{--c:var(--ink)}.c-model{--c:var(--red)}.c-free{--c:#fff}.room i{background:var(--c)}
-.first{list-style:none;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:64px 24px}
-.first li{counter-increment:s;grid-column:span 3}
-.first li:nth-child(1){grid-column:span 4}.first li:nth-child(2){grid-column:span 2}
+.first{list-style:none;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 28px}
+.first li{counter-increment:s}
 .first .pic{border-radius:var(--r);overflow:hidden;border:1px solid #45453f}
-.first img{width:100%}
-.first li:nth-child(1) img{aspect-ratio:2.28;object-fit:cover}
+.first img{width:100%;aspect-ratio:1.85;object-fit:cover;object-position:left top}
 .first h3{margin-top:20px;font-size:27px}.first h3::before{content:counter(s) ". ";color:var(--yellow)}
 .first p{margin-top:8px;max-width:34em}
 .plain{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 72px}
 .plain h2{font-size:clamp(32px,3.7vw,50px);margin-bottom:18px}.plain p+p{margin-top:14px}
 @media(max-width:900px){
  .steps,.steps.two,.warn .msgs,.why,.room-key,.plain{grid-template-columns:minmax(0,1fr)}
- .first li:nth-child(n){grid-column:1/-1}.first li:nth-child(1) img{aspect-ratio:auto}
+ .first li:nth-child(n){grid-column:1/-1}
 }
 @media(max-width:640px){
  .dl-hero{padding:14px 0 36px}.dl-hero .lede{margin-bottom:16px;gap:8px}.dl-hero h1{font-size:46px}.dl-hero .lede .big{font-size:17px}
@@ -132,11 +130,10 @@ description: "Get Edizzo for your Mac or Windows PC, see what it needs, and get 
   <div class="lede"><h2>Your first lesson, in about five minutes</h2><p class="big">Start with one short video of you talking. Allow extra time the first time, while the speech model downloads.</p></div>
   <ol class="first">
     <li><div class="pic"><img src="img/download-new.webp" width="1008" height="533" loading="lazy" alt="Edizzo's Home, with a yellow New project button and a Record button beside it"></div><h3>Bring a video</h3><p>Click New project, choose your video and pick Clean up my talking video. Edizzo only reads your file. It never changes or moves it.</p></li>
-    <li><div class="pic"><img src="img/download-suggest.webp" width="582" height="526" loading="lazy" alt="The suggestions list, with ticked ideas such as Clean up voice and Quick zoom under a button that says Apply 5 ticked"></div><h3>Say yes to what you like</h3><p>Press Review suggestions, tick the ones you want, then Apply ticked.</p></li>
     <li><div class="pic wide" tabindex="0" role="group" aria-label="Picture of the transcript"><img src="img/download-words.webp" width="1117" height="603" loading="lazy" alt="The lesson's transcript, with a false start selected in yellow and words already cut shown in grey"></div><h3>Cut what you wish you hadn't said</h3><p>Select the words in the transcript and press delete. Click grey words to bring them back.</p></li>
     <li><div class="pic wide" tabindex="0" role="group" aria-label="Picture of the Export window"><img src="img/download-export.webp" width="1276" height="689" loading="lazy" alt="The Export window, with the main video and two Shorts ticked"></div><h3>Export it</h3><p>Click Export. Your video lands in Edizzo Exports, inside Movies on a Mac or Videos on Windows.</p></li>
   </ol>
-  <p style="margin-top:56px">None of this needs Claude. Edit for me and the Assistant do, with your own Claude plan or key. <a href="GUIDE.html#using-claude-optional">How to turn it on</a></p>
+  <p style="margin-top:56px">None of this needs Claude. With your own Claude plan or key, press Edit for me instead of step 2 and read the plan it writes. <a href="GUIDE.html#using-claude-optional">How to turn it on</a></p>
 </div></section>
 
 <section><div class="wrap plain">
