@@ -1,0 +1,175 @@
+---
+layout: site
+tone: "y"
+title: "Download Edizzo for Mac and Windows | Edizzo"
+description: "Get Edizzo for your Mac or Windows PC, see what it needs, and get past the first-time warning step by step. Free while it's early."
+---
+{% assign r = site.data.release %}
+<style>
+.dl-hero{background:var(--yellow);padding:34px 0 64px}
+.dl-hero .lede{margin-bottom:36px}
+.dl-hero .get{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.dl{border-radius:var(--r);padding:clamp(20px,2.6vw,36px);background:var(--bench);color:#fff;border:2px solid var(--bench)}
+.dl h2{font-size:clamp(28px,2.9vw,40px)}
+.dl p{margin:8px 0 22px;color:var(--fog)}
+.dl .btn{background:var(--yellow);color:var(--ink)}.dl .btn:hover{background:#fff}
+.dl .fine{margin:12px 0 0}
+.dl :focus-visible{outline-color:var(--yellow)}
+.dl.alt{background:none;color:var(--ink);border-color:var(--ink)}
+.dl.alt p,.dl.alt .fine{color:#4a4020}
+.dl.alt .btn{background:var(--ink);color:var(--yellow)}.dl.alt .btn:hover{background:#463a0c}
+.dl.alt :focus-visible{outline-color:var(--ink)}
+.dl-hero .phone{display:none}
+.which{display:flex;gap:8px;margin-bottom:36px}.which[hidden]{display:none}
+.which button{font:600 20px/1.2 "Funnel Display",sans-serif;color:inherit;background:none;border:0;border-bottom:4px solid rgba(33,26,2,.18);padding:12px 28px 12px 4px;cursor:pointer}
+.which button:hover{border-color:var(--ink)}.which button[aria-pressed=true]{border-color:var(--red)}
+.os{scroll-margin-top:96px}.os+.os{margin-top:72px}.which:not([hidden])~.os{margin-top:0}
+.os>h3{font-size:30px;margin-bottom:24px}
+.steps{list-style:none;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 56px}
+.steps.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.steps>li{counter-increment:s;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 18px;font-size:20px;line-height:1.45}
+.steps>li::before{content:counter(s);font:700 52px/.9 "Funnel Display",sans-serif}
+.steps b{font-weight:600}.steps .file{overflow-wrap:anywhere}
+.warn{background:var(--bench);color:#fff;border-radius:var(--r);margin-top:44px;padding:clamp(22px,3.4vw,48px)}
+.warn>p:first-child{color:var(--blue);margin-bottom:26px}
+.warn .msgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px}
+.warn h4{font:700 clamp(27px,2.9vw,40px)/1.1 "Funnel Display",sans-serif;letter-spacing:-.018em;color:var(--yellow);text-wrap:balance;margin-bottom:16px}
+.warn .sm{color:#fff;font:600 24px/1.2 "Funnel Display",sans-serif;margin:6px 0 14px}.warn p{color:var(--fog)}.warn p+p{margin-top:12px}.warn b{color:#fff;font-weight:600}
+.code{display:flex;align-items:stretch;background:#0f0f0e;border-radius:9px;margin:16px 0;overflow:hidden}
+.code pre{flex:1;min-width:0;white-space:pre-wrap;overflow-wrap:anywhere;padding:14px 16px;font:16px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#fff}
+.code button{flex:none;width:104px;font:600 16px/1 "Funnel Sans",sans-serif;border:0;background:var(--panel);color:#fff;cursor:pointer}
+.code button:hover{background:#45453f}.code button.ok{background:var(--blue);color:var(--ink)}
+.code button:focus-visible{outline-offset:-4px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.why{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:12px 64px;margin-top:56px}
+.why p{max-width:40em}.why p+p{margin-top:12px}
+.room{display:flex;gap:4px;height:84px}
+.room i{border-radius:7px}
+.room-key{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.7fr) minmax(0,2.3fr);gap:24px 4px;margin-top:22px}.room-key p{padding-right:14px;max-width:24em}
+.room-key h3::before{content:"";display:inline-block;width:18px;height:18px;border-radius:4px;margin-right:10px;background:var(--c);vertical-align:-1px}
+.room-key p{margin-top:6px;color:#4a4020}
+.c-app{--c:var(--ink)}.c-model{--c:var(--red)}.c-free{--c:#fff}.room i{background:var(--c)}
+.first{list-style:none;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 28px}
+.first li{counter-increment:s}
+.first .pic{border-radius:var(--r);overflow:hidden;border:1px solid #45453f}
+.first img{width:100%;aspect-ratio:1.85;object-fit:cover;object-position:left top}
+.first h3{margin-top:20px;font-size:27px}.first h3::before{content:counter(s) ". ";color:var(--yellow)}
+.first p{margin-top:8px;max-width:34em}
+.plain{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 72px}
+.plain h2{font-size:clamp(32px,3.7vw,50px);margin-bottom:18px}.plain p+p{margin-top:14px}
+@media(max-width:900px){
+ .steps,.steps.two,.warn .msgs,.why,.room-key,.plain{grid-template-columns:minmax(0,1fr)}
+ .first li:nth-child(n){grid-column:1/-1}
+}
+@media(max-width:640px){
+ .dl-hero{padding:14px 0 36px}.dl-hero .lede{margin-bottom:16px;gap:8px}.dl-hero h1{font-size:46px}.dl-hero .lede .big{font-size:17px}
+ .dl-hero .get{grid-template-columns:minmax(0,1fr);gap:12px}
+ .dl{padding:16px 18px}.dl p{margin:4px 0 12px;font-size:16px;line-height:1.4}.dl .btn{padding-block:14px}.dl .fine{margin-top:9px;font-size:14px}
+ .dl-hero .phone{display:block;margin-top:14px}
+ .os{scroll-margin-top:124px}
+ .code{flex-direction:column}.code button{width:auto;padding:15px}
+ .room{height:60px}
+ .first .wide{overflow-x:auto;margin-right:-18px;border-radius:var(--r) 0 0 var(--r)}.first .wide img{width:620px;max-width:none}
+}
+</style>
+
+<div class="dl-hero"><div class="wrap">
+  <div class="lede"><h1>Get Edizzo</h1><p class="big">Free while it's early. No account and no watermark. Pick your computer, and we'll walk you through opening it.</p></div>
+  <div class="get">
+    <div class="dl" data-os="mac"><h2>For Mac</h2><p>Apple silicon (M1 or newer), with macOS 14 Sonoma or newer. Intel Macs aren't supported.</p>
+      <a class="btn" data-get="mac" href="{{ r.base }}/{{ r.mac.file }}">Download for Mac</a>
+      <p class="fine">Version {{ r.version }}, {{ r.mac.size }}. <a href="#install-mac">How to open it on a Mac</a></p></div>
+    <div class="dl alt" data-os="windows"><h2>For Windows</h2><p>A 64-bit PC with Windows 11, or Windows 10 (22H2). Recording on Windows is new.</p>
+      <a class="btn" data-get="windows" href="{{ r.base }}/{{ r.windows.file }}">Download for Windows</a>
+      <p class="fine">Version {{ r.version }}, {{ r.windows.size }}. <a href="#install-windows">How to open it on Windows</a></p></div>
+  </div>
+  <p class="fine phone">On your phone? Open this page on the computer you edit on.</p>
+</div></div>
+
+<section id="install"><div class="wrap">
+  <div class="lede"><h2>Your computer may stop you once. That's&nbsp;expected.</h2><p class="big">Here are the messages you may see the first time, and exactly what to press.</p></div>
+  <div class="which" role="group" aria-label="Your computer" hidden><button type="button" data-show="mac" aria-pressed="true">On a Mac</button><button type="button" data-show="windows" aria-pressed="false">On Windows</button></div>
+
+  <div class="os" id="install-mac" data-panel="mac">
+    <h3>Install on a Mac</h3>
+    <ol class="steps two">
+      <li><span>Open <b class="file">{{ r.mac.file }}</b> and drag <b>Edizzo</b> into <b>Applications</b>.</span></li>
+      <li><span>Open Edizzo from Applications.</span></li>
+    </ol>
+    <div class="warn"><p>If macOS won't open it, look for the message you see:</p><div class="msgs">
+      <div><h4>“Apple could not verify Edizzo…”</h4><p>Open <b>System Settings</b>, then <b>Privacy &amp; Security</b>. Scroll down to the message about Edizzo, click <b>Open Anyway</b> and confirm.</p><p>You only do this once.</p></div>
+      <div><h4>“Edizzo is damaged and can't be opened”</h4><p>It is not really damaged. Early builds that Apple hasn't signed can show this. Open <b>Terminal</b>, paste this line and press Return:</p>
+        <div class="code"><pre tabindex="0" aria-label="Line for Terminal"><code>xattr -dr com.apple.quarantine /Applications/Edizzo.app</code></pre><button type="button" hidden>Copy</button><span class="vh" role="status"></span></div>
+        <p>Then open Edizzo again.</p></div>
+    </div></div>
+  </div>
+
+  <div class="os" id="install-windows" data-panel="windows">
+    <h3>Install on Windows</h3>
+    <ol class="steps">
+      <li><span>Open <b class="file">{{ r.windows.file }}</b>.</span></li>
+      <li><span>If Windows shows a warning, click <b>More info</b>, then <b>Run anyway</b>.</span></li>
+      <li><span>Choose where to install it, then open Edizzo from the <b>Start menu</b>.</span></li>
+    </ol>
+    <div class="warn"><p>The warning in step 2 looks like this:</p><div class="msgs">
+      <div><h4>“Windows protected your PC”</h4><p>The button you need is hidden at first. Click <b>More info</b>, and <b>Run anyway</b> appears.</p><p>You only do this once.</p></div>
+      <div><h4 class="sm">Good to know on Windows</h4><p>Edizzo installs for you only, so you don't need an administrator.</p><p>The newest features haven't been tried on a Windows PC yet. If this version gives you trouble, install an older one from <a href="https://github.com/ehoneahobed/edizzo-downloads/releases">all versions</a> and tell us what happened.</p></div>
+    </div></div>
+  </div>
+
+  <div class="why"><h3>Why the warning appears</h3><div><p>This early version isn't signed by Apple or Microsoft yet. A signature is how your computer checks who made an app. Without one, it stops and asks you first.</p><p>Follow these steps only for a copy of Edizzo you got from this page or from Edizzo's own updates.</p></div></div>
+</div></section>
+
+<section class="peach" id="need"><div class="wrap">
+  <div class="lede"><h2>Keep about 4&nbsp;GB free</h2><p class="big">Be online for your first project too. Edizzo downloads the model that turns speech into text, once. After that it works offline.</p></div>
+  <div class="room" aria-hidden="true"><i class="c-app" style="flex:1"></i><i class="c-model" style="flex:.7"></i><i class="c-free" style="flex:2.3"></i></div>
+  <div class="room-key"><div class="c-app"><h3>About 1 GB</h3><p>Edizzo itself</p></div><div class="c-model"><h3>0.7 GB</h3><p>The speech model, downloaded once with your first project</p></div><div class="c-free"><h3>The rest</h3><p>Room to work. Recording needs more: an hour takes about 5 GB.</p></div></div>
+</div></section>
+
+<section class="dark" id="first-lesson"><div class="wrap">
+  <div class="lede"><h2>Your first lesson, in about five minutes</h2><p class="big">Start with one short video of you talking. Allow extra time the first time, while the speech model downloads.</p></div>
+  <ol class="first">
+    <li><div class="pic"><img src="img/download-new.webp" width="1008" height="533" loading="lazy" alt="Edizzo's Home, with a yellow New project button and a Record button beside it"></div><h3>Bring a video</h3><p>Click New project, choose your video and pick Clean up my talking video. Edizzo only reads your file. It never changes or moves it.</p></li>
+    <li><div class="pic wide" tabindex="0" role="group" aria-label="Picture of the transcript"><img src="img/download-words.webp" width="1117" height="603" loading="lazy" alt="The lesson's transcript, with a false start selected in yellow and words already cut shown in grey"></div><h3>Cut what you wish you hadn't said</h3><p>Select the words in the transcript and press delete. Click grey words to bring them back.</p></li>
+    <li><div class="pic wide" tabindex="0" role="group" aria-label="Picture of the Export window"><img src="img/download-export.webp" width="1276" height="689" loading="lazy" alt="The Export window, with the main video and two Shorts ticked"></div><h3>Export it</h3><p>Click Export. Your video lands in Edizzo Exports, inside Movies on a Mac or Videos on Windows.</p></li>
+  </ol>
+  <p style="margin-top:56px">None of this needs Claude. With your own Claude plan or key, press Edit for me instead of step 2 and read the plan it writes. <a href="GUIDE.html#using-claude-optional">How to turn it on</a></p>
+</div></section>
+
+<section><div class="wrap plain">
+  <div><h2>What “early” means</h2><p>Some things will break. Watch your video from start to finish before you publish it.</p><p>Transcripts, captions and cutting by the words work in English only for now. You can still edit other languages by hand.</p><p><a href="GUIDE.html#known-limits-in-this-version">See all the known limits</a></p></div>
+  <div><h2>New versions, when you say so</h2><p>Edizzo looks for a newer version once a day and tells you. Press Download, then Close Edizzo and install, and follow the setup. On a Mac, that means dragging Edizzo into Applications again.</p><p>Nothing is downloaded or installed until you ask, and your projects stay as they are.</p><p><a href="https://github.com/ehoneahobed/edizzo-downloads/releases">See all versions</a></p></div>
+</div></section>
+
+<section class="yellow end"><div class="wrap"><h2>Stuck? Tell&nbsp;us.</h2><div><p class="big">Click Feedback at the top right of Edizzo and write what happened. When you have a few notes, click Send to the Edizzo team: Edizzo makes a zip for you to email to <a href="mailto:{{ site.contact }}">{{ site.contact }}</a>. Your video, photos and sound are never included.</p><p style="margin-top:12px">Edizzo won't open at all? Write to the same address.</p><div class="get"><a class="btn" href="GUIDE.html">Read the guide</a><a class="btn alt" href="GUIDE.html#sending-feedback">How to send feedback</a></div></div></div></section>
+
+<script>
+(function () {
+  var which = document.querySelector('.which'), panels = document.querySelectorAll('[data-panel]');
+  var show = function (os) {
+    panels.forEach(function (p) { p.hidden = p.dataset.panel !== os; });
+    which.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.show === os); });
+  };
+  var fromHash = function () { var m = /^#install-(mac|windows)$/.exec(location.hash); if (m) { show(m[1]); return true; } };
+  which.hidden = false;
+  if (!fromHash()) show(/Win/.test(navigator.platform || navigator.userAgent) ? 'windows' : 'mac');
+  addEventListener('hashchange', fromHash);
+  which.addEventListener('click', function (e) { if (e.target.dataset.show) show(e.target.dataset.show); });
+  // whichever file they take, its steps are the ones that are open
+  document.querySelectorAll('[data-get]').forEach(function (a) { a.addEventListener('click', function () { show(a.dataset.get); }); });
+  document.querySelectorAll('a[href^="#install-"]').forEach(function (a) { a.addEventListener('click', function () { show(a.hash.slice(9)); }); });
+  document.querySelectorAll('.code').forEach(function (c) {
+    var b = c.querySelector('button'), s = c.querySelector('[role=status]'), code = c.querySelector('code'), t;
+    b.hidden = false;
+    var done = function (ok) {
+      if (!ok) { getSelection().selectAllChildren(code); }
+      b.textContent = ok ? 'Copied' : 'Press ⌘C'; b.classList.toggle('ok', ok); s.textContent = ok ? 'Copied' : 'Selected. Press Command C to copy.';
+      clearTimeout(t); t = setTimeout(function () { b.textContent = 'Copy'; b.classList.remove('ok'); s.textContent = ''; }, 3000);
+    };
+    b.addEventListener('click', function () {
+      if (!navigator.clipboard) return done(false);
+      navigator.clipboard.writeText(code.textContent).then(function () { done(true); }, function () { done(false); });
+    });
+  });
+})();
+</script>

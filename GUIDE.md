@@ -1,17 +1,17 @@
-# Trying Edizzo: a guide for pilot testers
+# Edizzo: a guide
 
 Thank you for trying Edizzo. You talk, and it does the slow part: it plans the edit, finds the
 ums, the pauses and the best moments, and shows you what it would do before it does it. You can
 change anything by hand or by asking. This is an early version: things will break, and your notes
 are what make it better.
 
-This guide is for version 0.4.0, on Windows and the Mac.
+This guide is for version 0.5.0, on Windows and the Mac.
 
 **Start here:** [Install](#install) · [Your first edit](#your-first-edit-about-5-minutes)
 
 **When you want to…**
 
-- [record your screen and yourself](#record-your-screen-and-yourself-mac)
+- [record your screen and yourself](#record-your-screen-and-yourself)
 - [have the edit done for you](#edit-for-me)
 - [show what you're saying](#graphics-that-come-in-as-you-speak)
 - [hide something private](#hide-something-in-the-picture)
@@ -26,7 +26,7 @@ This guide is for version 0.4.0, on Windows and the Mac.
 - A Mac with Apple silicon (M1 or newer), or a 64-bit Windows 10 or 11 PC (see
   [Install on Windows](#install-on-windows)). Intel Macs aren't supported.
 - On a Mac, macOS 14 Sonoma or newer.
-- About 4 GB of free space: about 1 GB for the app, plus 1.6 GB for the speech-to-text
+- About 4 GB of free space: about 1 GB for the app, plus 0.7 GB for the speech-to-text
   model it downloads the first time. Recording needs more: an hour takes about 5 GB, and exporting
   a long recording needs room to work in. Edizzo tells you before it starts if there isn't enough.
 - An internet connection for your first project, to download that model once. After that,
@@ -71,8 +71,13 @@ What's different on Windows:
 - Preparing a project (the transcript especially) is slower than on a Mac, most of all
   without an NVIDIA graphics card. Try a short video first.
 - Exports use your graphics card's encoder (NVIDIA, Intel or AMD), or Windows' own.
-- Recording and the teleprompter are on the Mac only for now. A recording made with Edizzo on a Mac
-  opens on Windows, and you can still move the camera and change the layout there.
+- Recording has the same choices, with Ctrl+Alt in place of ⌃⌥. On Windows 10 a yellow border shows
+  around what is recorded; it isn't in the video.
+- Apps you leave out, and notifications, are covered: the recording keeps what was there before they
+  came, or a dark patch for an app that was open from the start. A Mac shows what is behind them. Their small
+  previews on the taskbar and in Alt+Tab can still be seen, so for something private record one window.
+- The teleprompter follows your voice in English, Spanish, Italian, Portuguese, French, German, Russian and
+  Ukrainian. With others, press Ctrl+Alt+↓ to go on.
 - The free AI that runs on the computer isn't on Windows yet. Claude works, with your own
   Claude plan or a key.
 - Logs are in `%APPDATA%\Edizzo\logs` (**Help > Show logs** opens them).
@@ -85,7 +90,7 @@ What's different on Windows:
    video**, **Edit a vlog or b-roll montage**, or **Just let me edit**. Pick a size
    (YouTube, Shorts and TikTok, Square, Instagram, or your own).
 3. Wait while Edizzo prepares the project. The first time, it downloads the
-   speech-to-text model (about 1.6 GB). Later projects skip that step.
+   speech-to-text model (about 0.7 GB). Later projects skip that step.
 4. Press **Review suggestions** at the top. Tick the ones you want in the list on the right and
    press **Apply ticked**, or open one to preview it or apply just that one. **⌘Z** undoes anything.
 5. Edit by hand on the timeline: drag the clip edges, **S** splits at the playhead,
@@ -99,17 +104,17 @@ What's different on Windows:
 **Help > Getting started tips** shows the tour again, and **Help > Keyboard shortcuts**
 lists every key.
 
-## Record your screen and yourself (Mac)
+## Record your screen and yourself
 
 1. Press **Record** on Home, or at the top of an open project to add to it.
 2. Choose what to record: a screen, one window, an area, or only you. Turn on your camera,
-   your microphone and, if you want it, the computer's sound. The first time, macOS asks for your
+   your microphone and, if you want it, the computer's sound. The first time, a Mac asks for your
    permission for each.
 3. Press **Start recording**. A bar at the bottom of the screen pauses, starts over or stops.
 4. Press **Stop and save**. The recording opens in Edizzo with a clean background, a smooth pointer and
    a zoom wherever you clicked.
 
-Keys that work in any app while you record (Control and Option, not Command):
+Keys that work in any app while you record (Control and Option on a Mac, Ctrl and Alt on Windows):
 
 | Keys | What they do |
 |---|---|
@@ -128,10 +133,11 @@ just under the camera and never shows in the recording.
 - Read a line out, or write a point and say it in your own words. Paste from Google Docs or Word
   and your headings, lists and bold stay.
 - It follows your voice, and waits when you say something that isn't in it.
-- Following your voice needs macOS 26. On older versions, click a line or press ⌃⌥↓ to go on.
-- Listening happens on your Mac. Nothing you say is sent anywhere.
+- It follows English scripts on any supported Mac, and other languages on macOS 26 and Windows. Otherwise, click a
+  line or press ⌃⌥↓ to go on.
+- Listening happens on your computer. Nothing you say is sent anywhere.
 
-Your recordings are kept in **Movies > Edizzo Recordings**.
+Your recordings are kept in **Movies > Edizzo Recordings**, or **Videos > Edizzo Recordings** on Windows.
 
 ## Edit for me
 
@@ -162,8 +168,8 @@ change its colours and shape. Any of them can have one of 12,000 icons.
 Select a clip and choose **Hide something here**. Drag the box over what people shouldn't see.
 **Follow it** makes the box go along with something that moves, and tells you if it loses it.
 
-For passwords, addresses and anything else that must stay secret, choose **One colour**. Blur and
-squares are for tidiness, because what is under them can sometimes be guessed. Check the exported
+For passwords, addresses and anything else that must stay secret, choose **Solid**. **Blur** and
+**Pixels** are for tidiness, because what is under them can sometimes be guessed. Check the exported
 video before you share it. Your original file still shows what is hidden.
 
 ## Short clips from a long video
@@ -237,7 +243,7 @@ This is the most useful thing you can do.
    Write what happened and what you expected. Keep the screenshot if it helps.
 2. When you've saved a few notes, click **Send to the Edizzo team…**. Edizzo puts a zip
    in your Downloads folder. If an email opens, drag the zip into it; if not, send the zip
-   to the person who gave you Edizzo.
+   to contact@bozomalabs.com.
 
 The zip holds your notes, screenshots, the list of edits in the project, the app's logs,
 and the versions of Edizzo and your computer's system. It never holds your video, photos or sound, and your
@@ -260,7 +266,8 @@ the old one.
 
 - Your videos, photos, sounds, transcripts and projects stay on your computer.
 - If you turn on Claude, the words that were said and small still frames are sent to
-  Anthropic to answer your requests. File paths and people's names are not sent.
+  Anthropic to answer your requests. File paths, and the names you give
+  to speakers, are not sent; a name that somebody says is part of the words.
 - If you search for free pictures or music, your search words go to Pixabay or Coverr. Edizzo's online set
   is downloaded from GitHub, and only what you use.
 - Once a day Edizzo checks whether a new version is out. That only reads a small
@@ -274,8 +281,8 @@ the old one.
 - Transcripts, captions and editing by what was said work in English only. Other
   languages can still be edited by hand.
 - On a Mac, Apple silicon only.
-- Recording is on the Mac only.
-- What is new in 0.4.0 hasn't been tried on a Windows PC yet. If it gives you trouble, install 0.3.0 from
+- Recording on Windows is new.
+- What is new since 0.3.0 hasn't been tried on a Windows PC yet. If it gives you trouble, install 0.3.0 from
   [all versions](https://github.com/ehoneahobed/edizzo-downloads/releases) and tell us what happened.
 - Edit for me is newest and has been tried most on screen lessons. Watch what it made before you publish.
 - The app isn't signed by Apple or Microsoft yet, so your computer warns you the first time.
@@ -291,7 +298,7 @@ also remove its data:
 
 - `%APPDATA%\Edizzo` (project copies, settings and logs)
 - `%LOCALAPPDATA%\Edizzo` (caches)
-- `%USERPROFILE%\.cache\huggingface\hub\models--mobiuslabsgmbh--faster-whisper-large-v3-turbo`
+- `%USERPROFILE%\.cache\huggingface\hub\models--istupakov--parakeet-tdt-0.6b-v3-onnx`
   (the speech model)
 
 Your videos and the projects in **Edizzo Projects** (in your user folder) are yours: Edizzo never
@@ -303,7 +310,7 @@ Drag **Edizzo** from Applications to the Bin. To also remove its data:
 
 - `~/Library/Application Support/Edizzo` (project copies and caches)
 - `~/Library/Logs/Edizzo`
-- `~/.cache/huggingface/hub/models--mlx-community--whisper-large-v3-turbo` (the speech
+- `~/.cache/huggingface/hub/models--istupakov--parakeet-tdt-0.6b-v3-onnx` (the speech
   model)
 
 Your own videos, your recordings in **Movies > Edizzo Recordings** and the projects in **Edizzo
