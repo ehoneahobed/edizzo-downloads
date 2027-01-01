@@ -25,7 +25,7 @@ This guide is for version 0.5.0, on Windows and the Mac.
 
 - A Mac with Apple silicon (M1 or newer), or a 64-bit Windows 10 or 11 PC (see
   [Install on Windows](#install-on-windows)). Intel Macs aren't supported.
-- On a Mac, macOS 13 Ventura or newer.
+- On a Mac, macOS 14 Sonoma or newer.
 - About 4 GB of free space: about 1 GB for the app, plus 0.7 GB for the speech-to-text
   model it downloads the first time. Recording needs more: an hour takes about 5 GB, and exporting
   a long recording needs room to work in. Edizzo tells you before it starts if there isn't enough.
