@@ -116,7 +116,7 @@ details p{margin-top:12px;max-width:42em;color:var(--soft)}
 .foot{background:var(--bench);color:var(--fog);padding:72px 0 48px}
 .foot .wrap{display:grid;grid-template-columns:minmax(0,3fr) repeat(3,minmax(0,1fr));gap:36px 40px}
 .foot .brand .word *{stroke:#fff}.foot .brand .word [fill="#211A02"]:not([stroke]),.foot .brand .word circle:not([r="38"]){fill:#fff}
-.foot .brand+p{margin-top:16px}
+.foot .brand+p{margin-top:16px}.foot .mail{margin-top:10px}.foot .mail a{color:#fff}
 .foot li{margin-bottom:10px}.foot li a{color:#fff;text-decoration:none}.foot li a:hover{text-decoration:underline}
 .foot .fine{grid-column:1/-1;color:#a5a297;margin-top:20px}
 @media(max-width:900px){

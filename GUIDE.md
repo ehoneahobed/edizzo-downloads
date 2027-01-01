@@ -243,7 +243,7 @@ This is the most useful thing you can do.
    Write what happened and what you expected. Keep the screenshot if it helps.
 2. When you've saved a few notes, click **Send to the Edizzo team…**. Edizzo puts a zip
    in your Downloads folder. If an email opens, drag the zip into it; if not, send the zip
-   to the person who gave you Edizzo.
+   to contact@bozomalabs.com.
 
 The zip holds your notes, screenshots, the list of edits in the project, the app's logs,
 and the versions of Edizzo and your computer's system. It never holds your video, photos or sound, and your
